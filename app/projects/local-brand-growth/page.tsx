@@ -50,17 +50,17 @@ const roles = [
   {
     number: "01",
     title: "Content Strategy",
-    copy: "I helped define the direction, format, and purpose behind each local business feature so the content connected with students and supported local brand visibility.",
+    copy: "Defined the direction, format, and purpose of local business features for a student audience.",
   },
   {
     number: "02",
     title: "Creative Direction",
-    copy: "I guided the visual and storytelling approach across features, helping keep the series recognizable while allowing each business to feel unique.",
+    copy: "Guided the visual approach and storytelling so each feature reflected the business while fitting the series.",
   },
   {
     number: "03",
-    title: "Team Execution",
-    copy: "I coordinated with student team members, supported planning and editing decisions, and helped move content from idea to final execution.",
+    title: "Production Coordination",
+    copy: "Coordinated student teams, filming schedules, and editing handoffs to move local business features toward publication.",
   },
 ];
 
@@ -85,7 +85,7 @@ export default function LocalGrowthPage() {
       </div>
       <div className="story-copy">
         <p className="eyebrow">Overview</p>
-        <h2>Turning local stories into campus visibility.</h2>
+        <h2>Short videos for local businesses.</h2>
         <p>SOM-thing Local is a student-led initiative from SOMBA designed to connect local businesses with the university community through brand storytelling and content strategy.</p>
         <p>As Project Leader, I lead strategy development, creative direction, and cross-functional execution to build brand visibility, strengthen community relationships, and support local partners.</p>
       </div>
@@ -95,8 +95,8 @@ export default function LocalGrowthPage() {
       <div className="shell">
         <div className="local-section-heading">
           <p className="eyebrow">My role</p>
-          <h2>From student idea to repeatable content system.</h2>
-          <p>I helped shape SOM-thing Local into a recognizable content format that could be repeated across different local businesses while keeping the same goal: make local places feel more visible, approachable, and connected to student life.</p>
+          <h2>Planning, filming, and editing.</h2>
+          <p>The series uses a consistent short video format to introduce local businesses to students. Work includes business outreach, content planning, filming coordination, and creative feedback.</p>
         </div>
         <div className="local-role-grid">
           {roles.map((role) => <article key={role.number}>
@@ -125,7 +125,7 @@ export default function LocalGrowthPage() {
               <p className="reel-category">{campaign.category}</p>
               <h3>{campaign.name}</h3>
               <p>{campaign.description}</p>
-              <strong>Watch Reel →</strong>
+              <strong>Watch Reel</strong>
             </div>
           </a>)}
         </div>
@@ -136,7 +136,7 @@ export default function LocalGrowthPage() {
       <div className="shell local-impact-layout">
         <div>
           <p className="eyebrow">Why it matters</p>
-          <h2>Local stories create stronger community visibility.</h2>
+          <h2>What the project delivered.</h2>
         </div>
         <div className="local-impact-copy">
           <p>SOM-thing Local combined student perspective, short-form storytelling, and consistent creative direction to help local businesses connect with campus audiences through a repeatable content model.</p>
@@ -150,8 +150,8 @@ export default function LocalGrowthPage() {
     </section>
 
     <section className="local-closing shell">
-      <p>This project reflects how content strategy can turn local relationships into visible community value.</p>
-      <Link className="button button-dark" href="/projects">Back to Projects →</Link>
+      <p>Explore more content, brand marketing, and leadership projects.</p>
+      <Link className="button button-dark" href="/projects">Back to Projects</Link>
     </section>
   </div>;
 }

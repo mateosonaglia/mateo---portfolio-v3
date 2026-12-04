@@ -12,7 +12,7 @@ export default function InternationalPage() {
       <div className="case-meta">
         <div><b>Team</b><span>International Sales, Marketing &amp; Business Development</span></div>
         <div><b>Company</b><span>The Cheesecake Factory Bakery</span></div>
-        <div><b>Scope</b><span>Summer 2026–November 2026</span></div>
+        <div><b>Scope</b><span>Summer 2026 to November 2026</span></div>
         <div><b>Focus</b><span>Order-process workflow · Marketing strategy · Cross-functional collaboration</span></div>
         <div><b>Foundation</b><span>International market research · Product and pricing strategy · Competitive analysis · LinkedIn strategy</span></div>
       </div>
@@ -41,7 +41,7 @@ export default function InternationalPage() {
         <div className="chapter-heading"><p className="eyebrow">Chapter 01 · Understand</p><h2>Market and Competitive Research</h2></div>
         <div className="story-split">
           <Image src="/images/market-analysis.png" alt="Conceptual competitive positioning framework" width={1970} height={1122}/>
-          <div className="story-copy"><h3>Finding the opportunity inside the complexity</h3><p>Market and competitor research across international regions identified positioning opportunities, pricing differences, and market gaps to inform strategic recommendations.</p><p>The anonymized matrix shows the type of positioning logic used without disclosing brands, markets, or internal commercial information.</p></div>
+          <div className="story-copy"><h3>Research across international markets</h3><p>Market and competitor research across international regions identified positioning opportunities, pricing differences, and market gaps to inform strategic recommendations.</p><p>The anonymized matrix shows the type of positioning logic used without disclosing brands, markets, or internal commercial information.</p></div>
         </div>
         <p className="chapter-outcome"><b>Outcome:</b> Identified positioning gaps and informed expansion choices across priority regions.</p>
       </div>
@@ -63,10 +63,10 @@ export default function InternationalPage() {
         <div className="chapter-heading"><p className="eyebrow">Chapter 03 · Communicate</p><h2>International Go-To-Market &amp; LinkedIn Strategy</h2></div>
         <div className="story-split">
           <Image src="/images/linkedin-framework.png" alt="Conceptual LinkedIn content framework" width={1536} height={1024}/>
-          <div className="story-copy"><h3>Building credibility before asking for attention</h3><p>Digital channels were evaluated as key touchpoints for building brand credibility and awareness across international markets. The marketing strategy included concepts and content frameworks exploring how LinkedIn could support brand positioning and market entry objectives. Recommendations were presented to marketing leadership.</p><p>Execution was outside the project timeline, but the work established a strategic foundation for future digital activation.</p></div>
+          <div className="story-copy"><h3>LinkedIn content and marketing recommendations</h3><p>Digital channels were evaluated as key touchpoints for building brand credibility and awareness across international markets. The marketing strategy included concepts and content frameworks exploring how LinkedIn could support brand positioning and market entry objectives. Recommendations were presented to marketing leadership.</p><p>Execution was outside the project timeline, but the work established a strategic foundation for future digital activation.</p></div>
         </div>
         <p className="chapter-outcome"><b>Outcome:</b> Defined a scalable digital content framework to support long-term brand positioning.</p>
-        <Link className="button button-dark chapter-link" href="/projects">Back to projects →</Link>
+        <Link className="button button-dark chapter-link" href="/projects">Back to projects</Link>
       </div>
     </section>
   </>;

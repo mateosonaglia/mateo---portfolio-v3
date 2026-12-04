@@ -10,7 +10,7 @@ export default function LeadershipPage() {
         <p className="hero-lede">American Marketing Association · California Lutheran University Chapter</p>
       </div>
       <div className="case-meta">
-        <div><b>Role</b><span>Vice President → President</span></div>
+        <div><b>Role</b><span>Vice President, then President</span></div>
         <div><b>Focus</b><span>Leadership · Events · Partnerships · Engagement</span></div>
         <div><b>Scope</b><span>Campus-Wide Programming &amp; Professional Development</span></div>
       </div>
@@ -37,7 +37,7 @@ export default function LeadershipPage() {
         </div>
         <div className="progression-grid">
           <article>
-            <span>January 2026–Present</span>
+            <span>January 2026 to Present</span>
             <h3>President</h3>
             <ul>
               <li>Lead a student executive team in planning and executing campus-wide AMA initiatives</li>
@@ -47,7 +47,7 @@ export default function LeadershipPage() {
             </ul>
           </article>
           <article>
-            <span>May–December 2025</span>
+            <span>May to December 2025</span>
             <h3>Vice President</h3>
             <ul>
               <li>Supported events, guest speakers, and campus programming</li>
@@ -69,7 +69,7 @@ export default function LeadershipPage() {
 
       <article className="featured-event shell">
         <div className="featured-event-heading"><p className="eyebrow">Career exploration · October 2026</p><h2>New York City Career Trip</h2><p>President · Trip Lead · Relationship Building</p></div>
-        <div className="story-copy"><h3>Opening doors beyond campus</h3><p>I initiated and led a career trip connecting AMA members with professionals at five organizations: Hightouch, Ogilvy, Google, the NFL, and Chubb. The role covered outreach, logistics, member preparation, and on-site execution with university and industry partners.</p><p>The trip brought students into conversations about marketing, business, and career paths—and put relationship building at the center of the experience.</p></div>
+        <div className="story-copy"><h3>Outreach, planning, and on-site coordination</h3><p>I initiated and led a career trip connecting AMA members with professionals at five organizations: Hightouch, Ogilvy, Google, the NFL, and Chubb. The role covered outreach, logistics, member preparation, and on-site execution with university and industry partners.</p><p>The trip brought students into conversations about marketing, business, and career paths; and put relationship building at the center of the experience.</p></div>
       </article>
       <article className="featured-event shell">
         <div className="featured-event-heading"><p className="eyebrow">Fireside chat · November 2026</p><h2>Lessons from the Marketing C-Suite</h2><p>President · Event Host · Moderator</p></div>
@@ -159,11 +159,11 @@ export default function LeadershipPage() {
 
     <section className="leadership-closing shell">
       <p className="eyebrow">The takeaway</p>
-      <h2>Leadership is strongest when it creates access for others.</h2>
+      <h2>A year of chapter leadership.</h2>
       <p>The chapter’s work depends on a committed executive team and strong relationships with university and industry partners. Together, those efforts give students direct access to professionals, practical marketing experience, and a clearer view of possible career paths.</p>
       <div className="button-row">
-        <Link className="button button-dark" href="/projects">View More Projects →</Link>
-        <Link className="text-link" href="/contact">Connect with Mateo →</Link>
+        <Link className="button button-dark" href="/projects">View More Projects</Link>
+        <Link className="text-link" href="/contact">Connect with Mateo</Link>
       </div>
     </section>
   </div>;

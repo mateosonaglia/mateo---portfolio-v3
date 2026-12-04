@@ -1,0 +1,27 @@
+import Image from "next/image";
+import Link from "next/link";
+import { projects } from "./project-data";
+
+export default function ProjectPreviews() {
+  return <div className="portfolio-projects">
+    {projects.map((project) => <Link
+      className={`portfolio-project${project.external ? " agency-project" : ""}`}
+      href={project.href}
+      key={project.href}
+      {...(project.external ? { target: "_blank", rel: "noreferrer" } : {})}
+    >
+      <div className="portfolio-project-visual">
+        {project.image
+          ? <Image src={project.image} alt={project.alt} fill sizes="(max-width: 600px) 90vw, (max-width: 1100px) 44vw, 22vw" />
+          : <div className="agency-wordmark"><strong>GETALIKE</strong><span>Content and campaigns<br />for local organizations</span></div>}
+      </div>
+      <div className="portfolio-project-copy">
+        <p className="project-role">{project.role}</p>
+        <h3>{project.name}</h3>
+        <p>{project.description}</p>
+        <span className="project-action">{project.action}</span>
+        {project.external && <span className="external-note">getalike.agency · Opens in a new tab</span>}
+      </div>
+    </Link>)}
+  </div>;
+}

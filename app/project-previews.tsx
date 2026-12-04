@@ -13,7 +13,7 @@ export default function ProjectPreviews() {
       <div className="portfolio-project-visual">
         {project.image
           ? <Image src={project.image} alt={project.alt} fill sizes="(max-width: 600px) 90vw, (max-width: 1100px) 44vw, 22vw" />
-          : <div className="agency-wordmark"><strong>GETALIKE</strong><span>Content and campaigns<br />for local organizations</span></div>}
+          : <div className="agency-wordmark"><Image src="/images/getalike-logo.webp" alt="GETALIKE logo" width={1100} height={330} unoptimized /></div>}
       </div>
       <div className="portfolio-project-copy">
         <p className="project-role">{project.role}</p>

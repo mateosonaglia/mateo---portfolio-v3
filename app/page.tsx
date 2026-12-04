@@ -7,7 +7,8 @@ export default function Home() {
     <section className="hero shell portfolio-hero">
       <div className="hero-copy">
         <h1>Brand marketing.<br />Partnerships.<br /><em>Business development.</em></h1>
-        <p className="hero-lede">I&apos;m Mateo Sonaglia. My experience includes international marketing, restaurant content, student leadership, and building a business. That work has involved planning campaigns, coordinating teams, and building relationships with clients and industry professionals.</p>
+        <p className="hero-lede">I&apos;m Mateo Sonaglia, a marketing and global business student building experience across international strategy, sales, brand marketing, content creation, entrepreneurship, and community leadership.</p>
+        <p className="hero-lede">From researching new markets to coordinating restaurant content and leading a student team, each project has taught me to look at both the people and the business behind the work. My approach combines market insight, strong relationships, and creative thinking with organized workflows and the follow-through to turn an idea into a finished project.</p>
         <div className="button-row">
           <a className="button button-primary" href="#selected-work">Explore my work</a>
           <Link className="button button-secondary" href="/resume">View experience</Link>
@@ -15,7 +16,7 @@ export default function Home() {
         <p className="hero-location">Los Angeles, California</p>
       </div>
       <div className="hero-portrait portfolio-portrait">
-        <div className="portrait-frame"><Image src="/images/mateo-headshot.jpg" alt="Mateo Sonaglia wearing a navy blazer outdoors" fill priority sizes="(max-width: 900px) 90vw, 38vw" /></div>
+        <div className="portrait-frame"><Image src="/images/mateo-headshot.webp" alt="Mateo Sonaglia wearing a navy blazer outdoors" fill priority unoptimized sizes="(max-width: 900px) 90vw, 38vw" /></div>
         <p className="portrait-caption">Mateo Sonaglia</p>
       </div>
     </section>

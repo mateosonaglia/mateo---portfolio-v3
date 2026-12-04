@@ -6,10 +6,10 @@ export default function Home() {
   return <div className="portfolio-home">
     <section className="hero shell portfolio-hero">
       <div className="hero-copy">
-        <h1>Connecting markets, people, and <em>growth.</em></h1>
+        <h1>Connecting brands, people, and <em>opportunity.</em></h1>
         <p className="hero-kicker">Brand marketing, partnerships, and business development.</p>
         <p className="hero-lede">I&apos;m Mateo Sonaglia, a marketing and global business student building experience across international strategy, sales, brand marketing, content creation, entrepreneurship, and community leadership.</p>
-        <p className="hero-lede">From researching new markets to coordinating restaurant content and leading a student team, each project has taught me to look at both the people and the business behind the work. My approach combines market insight, strong relationships, and creative thinking with organized workflows and the follow-through to turn an idea into a finished project.</p>
+        <p className="hero-lede">From researching new markets to coordinating restaurant content and leading a student team, each project has taught me to look at both the people and the business behind the work. My approach combines market insight, strong relationships, and creative thinking with organized workflows and the follow-through to turn ideas into projects that deliver results.</p>
         <div className="button-row">
           <a className="button button-primary" href="#selected-work">Explore my work</a>
           <Link className="button button-secondary" href="/resume">View experience</Link>

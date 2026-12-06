@@ -5,14 +5,14 @@ import { projects } from "./project-data";
 export default function ProjectPreviews() {
   return <div className="portfolio-projects">
     {projects.map((project) => <Link
-      className={`portfolio-project${project.external ? " agency-project" : ""}${project.href === "/projects/leadership" ? " leadership-project" : ""}`}
+      className={`portfolio-project${project.external ? " agency-project" : ""}${project.href === "/projects/leadership" ? " leadership-project" : ""}${project.href === "/projects/international-marketing" ? " bakery-project" : ""}`}
       href={project.href}
       key={project.href}
       {...(project.external ? { target: "_blank", rel: "noreferrer" } : {})}
     >
       <div className="portfolio-project-visual">
         {project.image
-          ? <Image src={project.image} alt={project.alt} fill sizes="(max-width: 600px) 90vw, (max-width: 1100px) 44vw, 22vw" />
+          ? <Image src={project.image} alt={project.alt} fill sizes="(max-width: 600px) 94vw, (max-width: 980px) 46vw, (max-width: 1556px) 46vw, 718px" />
           : <div className="agency-wordmark"><Image src="/images/getalike-logo.webp" alt="GETALIKE logo" width={1100} height={330} unoptimized /></div>}
       </div>
       <div className="portfolio-project-copy">

@@ -537,7 +537,8 @@ a:focus-visible { outline:3px solid var(--amber); outline-offset:5px; }
 .portfolio-project:hover { border-color:#8b9aa7; box-shadow:0 8px 24px #163a5f12; }
 .portfolio-project-visual { position:relative; min-height:330px; background:#e5e9eb; overflow:hidden; }
 .portfolio-project-visual img { object-fit:cover; object-position:center; }
-.portfolio-project:nth-child(2) .portfolio-project-visual img { object-fit:contain; padding:12px; }
+.bakery-project .portfolio-project-visual { background:#fffefa; }
+.bakery-project .portfolio-project-visual img { object-fit:contain; padding:clamp(28px,5vw,54px); }
 .portfolio-project-copy { display:flex; flex-direction:column; align-items:flex-start; padding:30px; }
 .portfolio-project-copy .project-role { font-size:14px; line-height:1.5; color:var(--blue); margin-bottom:14px; font-weight:650; }
 .portfolio-project-copy h3 { font-size:clamp(22px,1.9vw,28px); line-height:1.15; letter-spacing:-.03em; margin-bottom:16px; }

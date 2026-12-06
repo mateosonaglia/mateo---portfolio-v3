@@ -531,7 +531,7 @@ a:focus-visible { outline:3px solid var(--amber); outline-offset:5px; }
 .portfolio-home .eyebrow,.portfolio-project-index .eyebrow { font-size:14px; letter-spacing:.1em; }
 .portfolio-work { padding-top:64px; border-top:1px solid var(--rule); scroll-margin-top:30px; }
 .portfolio-work .section-heading { margin-bottom:40px; }
-.portfolio-work h2 { font-size:clamp(36px,4vw,58px); line-height:1.08; }
+.portfolio-work h2 { font-size:clamp(26px,2.5vw,34px); line-height:1.2; letter-spacing:-.035em; color:var(--blue); }
 .portfolio-projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
 .portfolio-project { display:grid; grid-template-columns:.8fr 1.2fr; background:var(--white); border:1px solid var(--rule); border-radius:14px; overflow:hidden; min-width:0; transition:box-shadow .2s,border-color .2s; }
 .portfolio-project:hover { border-color:#8b9aa7; box-shadow:0 8px 24px #163a5f12; }

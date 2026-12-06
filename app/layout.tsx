@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const nav = [
   ["Home", "/"],
-  ["Projects", "/projects"],
+  ["Projects", "/#selected-work"],
   ["Resume", "/resume"],
   ["Contact", "/contact"],
 ];

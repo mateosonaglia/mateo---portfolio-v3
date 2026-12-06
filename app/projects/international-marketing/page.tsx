@@ -66,7 +66,7 @@ export default function InternationalPage() {
           <div className="story-copy"><h3>LinkedIn content and marketing recommendations</h3><p>Digital channels were evaluated as key touchpoints for building brand credibility and awareness across international markets. The marketing strategy included concepts and content frameworks exploring how LinkedIn could support brand positioning and market entry objectives. Recommendations were presented to marketing leadership.</p><p>Execution was outside the project timeline, but the work established a strategic foundation for future digital activation.</p></div>
         </div>
         <p className="chapter-outcome"><b>Outcome:</b> Defined a scalable digital content framework to support long-term brand positioning.</p>
-        <Link className="button button-dark chapter-link" href="/projects">Back to projects</Link>
+        <Link className="button button-dark chapter-link" href="/#selected-work">Back to projects</Link>
       </div>
     </section>
   </>;

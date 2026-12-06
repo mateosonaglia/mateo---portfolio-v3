@@ -162,7 +162,7 @@ export default function LeadershipPage() {
       <h2>A year of chapter leadership.</h2>
       <p>The chapter’s work depends on a committed executive team and strong relationships with university and industry partners. Together, those efforts give students direct access to professionals, practical marketing experience, and a clearer view of possible career paths.</p>
       <div className="button-row">
-        <Link className="button button-dark" href="/projects">View More Projects</Link>
+        <Link className="button button-dark" href="/#selected-work">View More Projects</Link>
         <Link className="text-link" href="/contact">Connect with Mateo</Link>
       </div>
     </section>

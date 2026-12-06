@@ -151,7 +151,7 @@ export default function LocalGrowthPage() {
 
     <section className="local-closing shell">
       <p>Explore more content, brand marketing, and leadership projects.</p>
-      <Link className="button button-dark" href="/projects">Back to Projects</Link>
+      <Link className="button button-dark" href="/#selected-work">Back to Projects</Link>
     </section>
   </div>;
 }

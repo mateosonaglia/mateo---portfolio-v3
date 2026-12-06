@@ -62,6 +62,7 @@ export default function ResumePage() {
       <p className="eyebrow">Resume snapshot</p>
       <h1>Experience Snapshot</h1>
       <p className="resume-subtitle">Partnerships · Sales · Marketing · Business Development</p>
+      <a className="button button-primary" href="/Mateo-Sonaglia-Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
       
     </section>
 

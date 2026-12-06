@@ -20,7 +20,6 @@ export default function ProjectPreviews({ compact = false }: { compact?: boolean
         <h3>{project.name}</h3>
         <p>{compact ? project.summary : project.description}</p>
         <span className="project-action">{project.action}</span>
-        {project.external && <span className="external-note">getalike.agency · Opens in a new tab</span>}
       </div>
     </Link>)}
   </div>;

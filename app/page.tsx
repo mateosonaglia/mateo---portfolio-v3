@@ -22,7 +22,7 @@ export default function Home() {
     </section>
 
     <section className="section shell portfolio-work" id="selected-work">
-      <div className="section-heading"><div><p className="eyebrow">Selected work</p><h2>Four projects.<br />Different sides of marketing.</h2></div></div>
+      <div className="section-heading"><h2>A closer look at my work.</h2></div>
       <ProjectPreviews compact />
     </section>
 

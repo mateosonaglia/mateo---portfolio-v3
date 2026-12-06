@@ -5,7 +5,7 @@ import { projects } from "./project-data";
 export default function ProjectPreviews() {
   return <div className="portfolio-projects">
     {projects.map((project) => <Link
-      className={`portfolio-project${project.external ? " agency-project" : ""}`}
+      className={`portfolio-project${project.external ? " agency-project" : ""}${project.href === "/projects/leadership" ? " leadership-project" : ""}`}
       href={project.href}
       key={project.href}
       {...(project.external ? { target: "_blank", rel: "noreferrer" } : {})}

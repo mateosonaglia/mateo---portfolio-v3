@@ -32,11 +32,11 @@ export const projects = [
   {
     name: "American Marketing Association",
     role: "Chapter President",
-    description: "Led the executive team, organized a New York career trip, and brought industry professionals to campus for events and conversations.",
+    description: "Lead an executive team and a chapter of 50+ members. Organized a New York career trip and brought industry professionals to campus for events and conversations.",
     href: "/projects/leadership",
     external: false,
-    image: "/images/creator-challenge.jpg",
-    alt: "AMA students and marketing leaders at the Cheesecake Factory Creator Challenge",
+    image: "/images/ama-google-career-trip.webp",
+    alt: "Cal Lutheran AMA members on the New York career trip at Google",
     action: "Explore the leadership work",
   },
 ];

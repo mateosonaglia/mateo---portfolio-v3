@@ -588,3 +588,10 @@ a:focus-visible { outline:3px solid var(--amber); outline-offset:5px; }
 
 .hero-actions .button { min-width:0; gap:16px; }
 .hero-actions .button span { font-size:1.2em; line-height:1; }
+
+/* Landscape covers preserve context in project photography. */
+.portfolio-projects .portfolio-project { display:flex; flex-direction:column; }
+.portfolio-projects .portfolio-project-visual { min-height:0; aspect-ratio:16/9; }
+.portfolio-projects .portfolio-project-copy { flex:1; }
+.portfolio-projects .portfolio-project-copy>p:not(.project-role) { min-height:0; }
+.leadership-project .portfolio-project-visual img { object-position:50% 68%; }

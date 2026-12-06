@@ -524,12 +524,10 @@ a:focus-visible { outline:3px solid var(--amber); outline-offset:5px; }
 .portfolio-hero h1 em { color:var(--amber); }
 .portfolio-hero .hero-lede { max-width:610px; font-size:18px; color:#46515b; }
 .portfolio-hero .button-row { flex-wrap:wrap; }
-.hero-location { margin:0; color:var(--muted); font-size:14px; }
-.portfolio-portrait { min-height:0; width:100%; aspect-ratio:1; align-self:center; margin-bottom:32px; }
+.portfolio-portrait { min-height:0; width:100%; aspect-ratio:1; align-self:center; margin-bottom:0; }
 .portfolio-portrait .portrait-frame { inset:0; border-radius:20px; box-shadow:none; }
 .portfolio-portrait .portrait-frame img { object-position:50% 55%; transform:none; filter:none; }
 .portfolio-portrait .portrait-frame:after { display:none; }
-.portrait-caption { position:absolute; top:calc(100% + 12px); margin:0; font-size:14px; color:var(--muted); }
 .portfolio-home .eyebrow,.portfolio-project-index .eyebrow { font-size:14px; letter-spacing:.1em; }
 .portfolio-work { padding-top:64px; border-top:1px solid var(--rule); scroll-margin-top:30px; }
 .portfolio-work .section-heading { margin-bottom:40px; }
@@ -575,7 +573,7 @@ a:focus-visible { outline:3px solid var(--amber); outline-offset:5px; }
   .portfolio-hero { padding-block:42px 56px; }
   .portfolio-hero h1 { font-size:clamp(28px,7.8vw,46px); line-height:1.16; letter-spacing:-.045em; }
   .portfolio-hero .hero-lede { font-size:17px; }
-  .portfolio-portrait { width:100%; margin-bottom:26px; }
+  .portfolio-portrait { width:100%; margin-bottom:0; }
   .portfolio-home .section { padding-block:64px; }
   .portfolio-projects { grid-template-columns:1fr; gap:22px; }
   .portfolio-project-copy { padding:26px; }
@@ -587,3 +585,6 @@ a:focus-visible { outline:3px solid var(--amber); outline-offset:5px; }
 
 .agency-wordmark { padding:24px; }
 .agency-wordmark img { display:block; width:100%; height:auto; object-fit:contain; }
+
+.hero-actions .button { min-width:0; gap:16px; }
+.hero-actions .button span { font-size:1.2em; line-height:1; }

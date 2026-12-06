@@ -6,9 +6,9 @@ export default function Home() {
   return <div className="portfolio-home">
     <section className="hero shell portfolio-hero">
       <div className="hero-copy">
-        <h1>Connecting brands, people, and <em>opportunity.</em></h1>
+        <h1>From global markets to <em>local businesses.</em></h1>
         <p className="hero-lede">I&apos;m Mateo Sonaglia, a marketing and global business student building a career in brand marketing, partnerships, and business development.</p>
-        <p className="hero-lede">At The Cheesecake Factory Bakery, I researched international markets and presented a global marketing strategy to senior marketing leaders. Other work includes creating content and building partnerships with local businesses, leading a 50+ member marketing chapter, and co-founding the marketing agency GETALIKE. Each experience has strengthened how I understand a business, work with people, and move projects forward.</p>
+        <p className="hero-lede">My work has taken me from researching international markets and developing and presenting a global marketing strategy to senior leaders at The Cheesecake Factory Bakery to creating content and building partnerships with local businesses. I also lead a 50+ member marketing chapter and co-founded GETALIKE to support local businesses with their marketing. Each experience has strengthened how I understand a business, work with people, and move projects forward.</p>
         <div className="button-row hero-actions">
           <a className="button button-primary" href="#selected-work">Explore my work <span aria-hidden="true">→</span></a>
           <Link className="button button-secondary" href="/resume">View resume <span aria-hidden="true">→</span></Link>

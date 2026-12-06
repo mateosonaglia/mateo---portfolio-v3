@@ -30,11 +30,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="main-content">{children}</main>
         <footer className="site-footer">
           <div className="shell footer-grid">
-            <div><p className="eyebrow light">Mateo Sonaglia</p><h2>Brand marketing.<br />Partnerships.<br />Business development.</h2></div>
+            <div className="footer-identity"><Link className="footer-name" href="/">Mateo Sonaglia</Link><p>Brand marketing and business development.</p></div>
             <div><b>Navigate</b>{nav.map(([label, href]) => <Link href={href} key={href}>{label}</Link>)}</div>
             <div><b>Connect</b><a href="mailto:mateosonaglia12@gmail.com">Email</a><a href="https://www.linkedin.com/in/mateo-sonaglia-0b5757264" target="_blank" rel="noreferrer">LinkedIn</a></div>
           </div>
-          <div className="shell footer-bottom"><span>© 2026 Mateo Sonaglia</span><span>Brand marketing, partnerships, and business development.</span></div>
+          <div className="shell footer-bottom"><span>© 2026 Mateo Sonaglia</span></div>
         </footer>
       </body>
     </html>

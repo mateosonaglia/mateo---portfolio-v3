@@ -25,6 +25,13 @@ export default function Home() {
       <ProjectPreviews compact />
     </section>
 
-    <section className="section shell closing portfolio-closing"><p className="eyebrow">Get in touch</p><h2>Let&apos;s talk.</h2><p>For projects, collaborations, and career conversations.</p><Link className="button button-primary" href="/contact">Contact Mateo</Link></section>
+    <section className="section shell closing portfolio-closing" id="connect" aria-labelledby="connect-heading">
+      <h2 id="connect-heading">Let&apos;s talk.</h2>
+      <p>For career opportunities, projects, and collaborations.</p>
+      <div className="closing-actions">
+        <a className="button button-primary" href="mailto:mateosonaglia12@gmail.com">Email me <span aria-hidden="true">→</span></a>
+        <a className="text-link" href="https://www.linkedin.com/in/mateo-sonaglia-0b5757264" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
   </div>;
 }

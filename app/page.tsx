@@ -14,9 +14,10 @@ export default function Home() {
           <Link className="button button-secondary" href="/resume">View resume <span aria-hidden="true">→</span></Link>
         </div>
       </div>
-      <div className="hero-portrait portfolio-portrait">
+      <figure className="hero-portrait portfolio-portrait">
         <div className="portrait-frame"><Image src="/images/mateo-headshot.webp" alt="Mateo Sonaglia wearing a navy blazer outdoors" fill priority unoptimized sizes="(max-width: 900px) 90vw, 38vw" /></div>
-      </div>
+        <figcaption className="portrait-languages"><strong>Trilingual</strong><span>Spanish, English &amp; German</span></figcaption>
+      </figure>
     </section>
 
     <section className="section shell portfolio-work" id="selected-work">

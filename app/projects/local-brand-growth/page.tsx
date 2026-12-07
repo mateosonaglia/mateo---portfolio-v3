@@ -1,7 +1,35 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import styles from "./local-brand-growth.module.css";
+
+export const metadata: Metadata = {
+  title: "SOM-thing Local | Community & Local Brand Growth",
+  description: "Leading seven student ambassadors, building local business partnerships, and guiding content strategy and production for SOM-thing Local.",
+};
 
 const campaigns = [
+  {
+    name: "Crawford’s Social",
+    category: "Local Dining",
+    description: "A restaurant feature introducing Crawford’s Social to the campus community.",
+    image: "/images/local-crawfords-social.webp",
+    link: "https://www.instagram.com/reel/Dgl5H6MtBcY/",
+  },
+  {
+    name: "Brazzos Pizza",
+    category: "Local Dining",
+    description: "A local pizza spot featured through the SOM-thing Local series.",
+    image: "/images/local-brazzos-pizza.webp",
+    link: "https://www.instagram.com/p/DgTytgchaV4/",
+  },
+  {
+    name: "Honey Cup Coffee",
+    category: "Cafés & Study Spots",
+    description: "A coffee shop feature helping students discover a local business.",
+    image: "/images/local-honey-cup.webp",
+    link: "https://www.instagram.com/p/DfjEQPOFcd7/",
+  },
   {
     name: "3 Amigos",
     category: "Local Dining",
@@ -46,112 +74,92 @@ const campaigns = [
   },
 ];
 
-const roles = [
+
+const responsibilities = [
   {
-    number: "01",
+    title: "Business Partnerships",
+    copy: "Build relationships with local businesses, coordinate outreach, and align each feature with the partner’s goals.",
+  },
+  {
     title: "Content Strategy",
-    copy: "Defined the direction, format, and purpose of local business features for a student audience.",
+    copy: "Define the direction, format, and interview approach for stories that connect with a student audience.",
   },
   {
-    number: "02",
     title: "Creative Direction",
-    copy: "Guided the visual approach and storytelling so each feature reflected the business while fitting the series.",
+    copy: "Guide interviews, filming, and visual storytelling so each business has its own voice within a consistent series.",
   },
   {
-    number: "03",
-    title: "Production Coordination",
-    copy: "Coordinated student teams, filming schedules, and editing handoffs to move local business features toward publication.",
+    title: "Team & Production",
+    copy: "Lead seven ambassadors, coordinate filming schedules and editing handoffs, and follow projects through to publication.",
   },
 ];
 
 export default function LocalGrowthPage() {
-  return <div className="local-growth-page">
-    <section className="case-hero local-growth-hero shell">
-      <div>
-        <p className="eyebrow">Case study 03 · Local growth</p>
-        <h1>Community &amp; Local Brand Growth</h1>
-        <p className="hero-lede">SOM-thing Local Initiative · School of Management Brand Ambassadors</p>
-      </div>
-      <div className="case-meta">
-        <div><b>Role</b><span>Project Leader</span></div>
-        <div><b>Focus</b><span>Strategy · Content · Community Engagement</span></div>
-        <div><b>Scope</b><span>Local Businesses · Student-Led Teams</span></div>
-      </div>
-    </section>
-
-    <section className="local-overview shell">
-      <div className="local-logo-panel">
-        <Image src="/images/somba-logo.jpg" alt="School of Management Brand Ambassadors logo" width={800} height={800}/>
-      </div>
-      <div className="story-copy">
-        <p className="eyebrow">Overview</p>
-        <h2>Short videos for local businesses.</h2>
-        <p>SOM-thing Local is a student-led initiative from SOMBA designed to connect local businesses with the university community through brand storytelling and content strategy.</p>
-        <p>As Project Leader, I lead strategy development, creative direction, and cross-functional execution to build brand visibility, strengthen community relationships, and support local partners.</p>
-      </div>
-    </section>
-
-    <section className="local-role-section">
-      <div className="shell">
-        <div className="local-section-heading">
-          <p className="eyebrow">My role</p>
-          <h2>Planning, filming, and editing.</h2>
-          <p>The series uses a consistent short video format to introduce local businesses to students. Work includes business outreach, content planning, filming coordination, and creative feedback.</p>
+  return <div className={styles.page}>
+    <div className="shell">
+      <Link className={styles.backLink} href="/#selected-work"><span aria-hidden="true">←</span> All projects</Link>
+      <header className={styles.hero}>
+        <div>
+          <p className={styles.eyebrow}>SOM-thing Local</p>
+          <h1>Community &amp; Local Brand Growth</h1>
+          <p className={styles.intro}>Lead a team of seven student ambassadors and partner with local businesses to turn their stories into short videos. The work combines business outreach, content strategy, creative direction, and production planning to connect local partners with the Cal Lutheran community.</p>
+          <dl className={styles.facts}>
+            <div><dt>Role</dt><dd>Project Leader</dd></div>
+            <div><dt>Team</dt><dd>7 student ambassadors</dd></div>
+            <div><dt>Initiative</dt><dd>School of Management Brand Ambassadors</dd></div>
+          </dl>
         </div>
-        <div className="local-role-grid">
-          {roles.map((role) => <article key={role.number}>
-            <span>{role.number}</span>
+        <div className={styles.logo}>
+          <Image src="/images/somba-logo.jpg" alt="School of Management Brand Ambassadors logo" width={800} height={800} sizes="(max-width: 700px) 72px, 180px" priority />
+        </div>
+      </header>
+
+      <section className={styles.roleSection} aria-labelledby="role-title">
+        <div className={styles.sectionHeading}>
+          <h2 id="role-title">Leading the work from outreach to publication.</h2>
+          <a className={styles.textLink} href="#local-videos">Explore the videos <span aria-hidden="true">↓</span></a>
+        </div>
+        <div className={styles.roleGrid}>
+          {responsibilities.map(role => <article key={role.title}>
             <h3>{role.title}</h3>
             <p>{role.copy}</p>
           </article>)}
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section className="local-work-section">
-      <div className="shell">
-        <div className="local-work-heading">
-          <p className="eyebrow">Selected work &amp; visuals</p>
-          <h2>One recognizable content system, six local stories.</h2>
-          <p>Content was produced collaboratively by the SOMBA team. My role focused on project leadership, content strategy, creative direction, and execution planning. Select pieces included my direct editing, while others were produced by team members under my direction.</p>
+      <section className={styles.workSection} id="local-videos" aria-labelledby="videos-title">
+        <div className={styles.galleryHeading}>
+          <h2 id="videos-title">Local businesses, in focus.</h2>
+          <span>9 videos from the series</span>
         </div>
-        <div className="local-reel-grid">
-          {campaigns.map((campaign, index) => <a className="local-reel-card" href={campaign.link} target="_blank" rel="noreferrer" key={`${campaign.name}-${index}`} aria-label={`Watch the ${campaign.name} Reel on Instagram in a new tab`}>
-            <div className="local-reel-preview">
-              <Image src={campaign.image} alt={`SOM-thing Local Reel thumbnail featuring ${campaign.name}`} width={900} height={1200}/>
-              <span className="reel-play" aria-hidden="true">▶</span>
+        <p className={styles.credit}>Produced collaboratively by the SOMBA team. My role spans project leadership, partnerships, content strategy, and creative direction, with hands-on editing on select pieces.</p>
+        <div className={styles.reelGrid}>
+          {campaigns.map(campaign => <a className={styles.reelCard} href={campaign.link} target="_blank" rel="noreferrer" key={campaign.name} aria-label={`Watch the ${campaign.name} video on Instagram in a new tab`}>
+            <div className={styles.reelPreview}>
+              <Image src={campaign.image} alt={`SOM-thing Local video thumbnail featuring ${campaign.name}`} width={900} height={1200} sizes="(max-width: 700px) 96px, 120px" />
             </div>
-            <div className="local-reel-copy">
-              <p className="reel-category">{campaign.category}</p>
+            <div className={styles.reelCopy}>
+              <p className={styles.category}>{campaign.category}</p>
               <h3>{campaign.name}</h3>
               <p>{campaign.description}</p>
-              <strong>Watch Reel</strong>
+              <strong>Watch video <span aria-hidden="true">↗</span></strong>
             </div>
           </a>)}
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section className="local-impact-section">
-      <div className="shell local-impact-layout">
-        <div>
-          <p className="eyebrow">Why it matters</p>
-          <h2>What the project delivered.</h2>
-        </div>
-        <div className="local-impact-copy">
-          <p>SOM-thing Local combined student perspective, short-form storytelling, and consistent creative direction to help local businesses connect with campus audiences through a repeatable content model.</p>
-          <ul>
-            <li>Created a repeatable format for local business features</li>
-            <li>Strengthened connections between students and local partners</li>
-            <li>Positioned SOMBA as a bridge to the local business community</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section className="local-closing shell">
-      <p>Explore more content, brand marketing, and leadership projects.</p>
-      <Link className="button button-dark" href="/#selected-work">Back to Projects</Link>
-    </section>
+      <section className={styles.impact} aria-labelledby="impact-title">
+        <h2 id="impact-title">What the project delivers.</h2>
+        <ul>
+          <li>A repeatable format for local business stories</li>
+          <li>Partnerships connecting businesses with campus audiences</li>
+          <li>A student team working through planning, production, and publication</li>
+        </ul>
+      </section>
+      <nav className={styles.bottomNav} aria-label="Continue exploring">
+        <Link href="/#selected-work"><span aria-hidden="true">←</span> Back to projects</Link>
+        <Link href="/#connect">Let&apos;s connect <span aria-hidden="true">→</span></Link>
+      </nav>
+    </div>
   </div>;
 }

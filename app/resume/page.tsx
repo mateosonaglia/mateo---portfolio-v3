@@ -7,7 +7,7 @@ const experience = [
     points: ["Initiated and led a New York career trip with visits to Google, the NFL, Hightouch, Ogilvy, and Chubb, coordinating outreach, logistics, and student preparation", "Led the AMA × Cheesecake Factory Creator Challenge, bringing student teams together to present campaign concepts to the company’s CMO and senior marketing leaders", "Organized and moderated Lessons from the Marketing C-Suite with former CMO Alan Cohen", "Oversee executive team coordination, event strategy, promotion, and professional partnerships"],
   },
   {
-    dates: "Summer 2026 to November 2026",
+    dates: "Summer 2025 & Summer 2026",
     org: "The Cheesecake Factory Bakery",
     role: "International Sales, Marketing & Business Development",
     summary: "Worked with the international team on order processes, marketing strategy, market research, and sales materials.",
@@ -163,3 +163,4 @@ export default function ResumePage() {
     </section>
   </>;
 }
+

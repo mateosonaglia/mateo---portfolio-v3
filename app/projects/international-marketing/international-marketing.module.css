@@ -73,3 +73,21 @@
   .teamCard,.operationsCard { padding:22px; }
   .bottomNav { gap:24px; }
 }
+
+.materialSummary { display:grid; grid-template-columns:minmax(0,1fr) 150px; gap:20px; align-items:start; }
+.materialSummary p { margin-bottom:16px; color:var(--muted); font-size:15px; }
+.materialVisual { display:block; min-width:0; overflow:hidden; border:1px solid var(--rule); border-radius:9px; background:var(--paper); }
+.materialVisual:hover { border-color:var(--amber); }
+.materialVisual img { display:block; width:100%; height:auto; object-fit:contain; }
+.materialVisual>span { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:9px; color:var(--blue); font-size:11px; font-weight:750; }
+.projection { margin:18px 0; padding-top:16px; border-top:1px solid #ffffff35; }
+.projection strong { display:block; font-size:18px; line-height:1.35; }
+.projection p { margin:8px 0 0; color:#e0e7ec; font-size:12px; line-height:1.65; }
+@media(max-width:740px) {
+  .materialSummary { grid-template-columns:minmax(0,1fr) 120px; gap:16px; }
+}
+@media(max-width:380px) {
+  .materialSummary { grid-template-columns:1fr; }
+  .materialVisual { width:150px; }
+}
+

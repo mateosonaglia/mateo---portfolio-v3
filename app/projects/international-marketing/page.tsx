@@ -1,73 +1,114 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import styles from "./international-marketing.module.css";
+
+export const metadata: Metadata = {
+  title: "International Marketing & Sales",
+  description: "International market research, a LinkedIn strategy presented to senior marketing leaders, and sales operations work at The Cheesecake Factory Bakery.",
+};
+
+const markets = ["Asia", "Middle East", "Europe", "Latin America"];
+const teams = ["Sales", "Marketing", "Operations", "Logistics", "Technical services"];
+
+const research = [
+  {
+    title: "Market & consumer research",
+    description: "Researched international markets, competitors, and consumer trends. Analyzed survey responses and retail trends to identify product and customer opportunities.",
+    image: "/images/market-analysis.png",
+    alt: "Conceptual matrix illustrating competitive positioning by price and quality",
+    width: 1800,
+    height: 1025,
+    action: "View positioning framework",
+  },
+  {
+    title: "Product & pricing recommendations",
+    description: "Compared product formats, price positioning, and perceived value to support sales and marketing recommendations for different markets.",
+    image: "/images/pricing-strategy.png",
+    alt: "Conceptual overview of pricing considerations for different product formats",
+    width: 1536,
+    height: 1024,
+    action: "View pricing framework",
+  },
+];
 
 export default function InternationalPage() {
-  return <>
-    <section className="case-hero shell">
-      <div>
-        <p className="eyebrow">Case study 01 · Global markets</p>
-        <h1>International Marketing &amp; Sales Operations</h1>
-        <p className="hero-lede">The Cheesecake Factory Bakery</p>
-      </div>
-      <div className="case-meta">
-        <div><b>Team</b><span>International Sales, Marketing &amp; Business Development</span></div>
-        <div><b>Company</b><span>The Cheesecake Factory Bakery</span></div>
-        <div><b>Scope</b><span>Summer 2026 to November 2026</span></div>
-        <div><b>Focus</b><span>Order-process workflow · Marketing strategy · Cross-functional collaboration</span></div>
-        <div><b>Foundation</b><span>International market research · Product and pricing strategy · Competitive analysis · LinkedIn strategy</span></div>
-      </div>
-    </section>
+  return <div className={styles.page}>
+    <div className="shell">
+      <Link className={styles.backLink} href="/#selected-work"><span aria-hidden="true">←</span> All projects</Link>
 
-    <section className="case-overview shell">
-      <div className="story-copy">
-        <p className="eyebrow">Overview</p>
-        <h2>From market insight to international sales execution.</h2>
-        <p>From summer through November 2026, work with The Cheesecake Factory Bakery’s International Sales, Marketing &amp; Business Development team covered market research, marketing strategy, customer materials, and order processes.</p>
-        <p>Two key projects were creating an order-processing workflow and presenting it to the team manager, and developing an international marketing strategy, including recommendations for LinkedIn. Together, these projects offered experience in both how a brand reaches international audiences and how the team organizes the work behind sales.</p>
-        <p className="confidentiality">Certain details have been omitted or adapted due to confidentiality. Frameworks shown are conceptual and exclude internal data, exact pricing, unreleased strategy, customer-specific information, and region-specific commercial details.</p>
-      </div>
-      <Image className="overview-photo" src="/images/cheesecake-overview.jpg" alt="Mateo standing in front of The Cheesecake Factory restaurant entrance" width={1039} height={1800}/>
-    </section>
-
-    <section className="case-section">
-      <div className="shell">
-        <div><p className="eyebrow">Sales operations</p><h2>Order-Processing Workflow</h2></div>
-        <div className="case-body"><p>Created an order-processing workflow and presented it to the team manager, bringing the process into a format that could be reviewed and discussed.</p><p>This work complemented the marketing projects with a closer look at the operational side of international sales.</p><div className="outcome">Deliverable: An order-processing workflow presented for management review.</div></div>
-      </div>
-    </section>
-
-    <section className="story-chapter alt">
-      <div className="shell">
-        <div className="chapter-heading"><p className="eyebrow">Chapter 01 · Understand</p><h2>Market and Competitive Research</h2></div>
-        <div className="story-split">
-          <Image src="/images/market-analysis.png" alt="Conceptual competitive positioning framework" width={1970} height={1122}/>
-          <div className="story-copy"><h3>Research across international markets</h3><p>Market and competitor research across international regions identified positioning opportunities, pricing differences, and market gaps to inform strategic recommendations.</p><p>The anonymized matrix shows the type of positioning logic used without disclosing brands, markets, or internal commercial information.</p></div>
+      <header className={styles.hero}>
+        <div>
+          <p className={styles.eyebrow}>The Cheesecake Factory Bakery</p>
+          <h1>International Marketing &amp; Sales Operations</h1>
+          <p className={styles.intro}>Developed and presented an international LinkedIn strategy to senior marketing leaders, alongside market research, buyer support, and international sales operations.</p>
+          <dl className={styles.facts}>
+            <div><dt>Team</dt><dd>International Sales, Marketing &amp; Business Development</dd></div>
+            <div><dt>Period</dt><dd>Summer to November 2026</dd></div>
+          </dl>
         </div>
-        <p className="chapter-outcome"><b>Outcome:</b> Identified positioning gaps and informed expansion choices across priority regions.</p>
-      </div>
-    </section>
+        <figure className={styles.photo}>
+          <Image src="/images/cheesecake-overview.jpg" alt="Mateo in front of a Cheesecake Factory restaurant" width={1039} height={1800} priority sizes="(max-width: 740px) 94vw, 240px" />
+        </figure>
+      </header>
 
-    <section className="story-chapter">
-      <div className="shell">
-        <div className="chapter-heading"><p className="eyebrow">Chapter 02 · Shape</p><h2>Product and Pricing Strategy</h2></div>
-        <div className="story-split reverse">
-          <div className="story-copy"><h3>Connecting format, value, and market expectations</h3><p>Pricing strategy varied by product format, requiring a balance between premium positioning and perceived value across international markets. Product size and format insights informed portfolio structuring and scalable global pricing alignment.</p><p>The framework communicates the strategic relationship between formats without revealing exact product specifications or prices.</p></div>
-          <Image src="/images/pricing-strategy.png" alt="International pricing considerations by product format" width={1536} height={1024}/>
-        </div>
-        <p className="chapter-outcome"><b>Outcome:</b> Supported portfolio planning and pricing alignment across international formats.</p>
-      </div>
-    </section>
+      <nav className={styles.sectionNav} aria-label="Case study sections">
+        <a href="#international-strategy">Strategy <span aria-hidden="true">↓</span></a>
+        <a href="#market-research">Market research <span aria-hidden="true">↓</span></a>
+        <a href="#sales-support">Sales &amp; collaboration <span aria-hidden="true">↓</span></a>
+      </nav>
 
-    <section className="story-chapter alt">
-      <div className="shell">
-        <div className="chapter-heading"><p className="eyebrow">Chapter 03 · Communicate</p><h2>International Go-To-Market &amp; LinkedIn Strategy</h2></div>
-        <div className="story-split">
-          <Image src="/images/linkedin-framework.png" alt="Conceptual LinkedIn content framework" width={1536} height={1024}/>
-          <div className="story-copy"><h3>LinkedIn content and marketing recommendations</h3><p>Digital channels were evaluated as key touchpoints for building brand credibility and awareness across international markets. The marketing strategy included concepts and content frameworks exploring how LinkedIn could support brand positioning and market entry objectives. Recommendations were presented to marketing leadership.</p><p>Execution was outside the project timeline, but the work established a strategic foundation for future digital activation.</p></div>
+      <section className={styles.featured} id="international-strategy" aria-labelledby="strategy-title">
+        <div className={styles.strategyCopy}>
+          <p className={styles.eyebrow}>Featured work</p>
+          <h2 id="strategy-title">International go-to-market &amp; social media strategy</h2>
+          <p>Developed an international LinkedIn strategy informed by market research, with recommendations for brand positioning, content themes, and international audience engagement.</p>
+          <div className={styles.deliverable}><span>Key deliverable</span><strong>Strategy proposal presented to senior marketing leaders.</strong></div>
+          <p className={styles.scopeNote}>The work focused on strategy and recommendations. Rollout was outside the project timeline.</p>
         </div>
-        <p className="chapter-outcome"><b>Outcome:</b> Defined a scalable digital content framework to support long-term brand positioning.</p>
-        <Link className="button button-dark chapter-link" href="/#selected-work">Back to projects</Link>
-      </div>
-    </section>
-  </>;
+        <a className={styles.featuredVisual} href="/images/linkedin-framework.png" target="_blank" rel="noreferrer" aria-label="Open the illustrative LinkedIn framework in a new tab">
+          <Image src="/images/linkedin-framework.png" alt="Illustrative LinkedIn content framework with product, brand, market, and educational themes" width={1536} height={1024} sizes="(max-width: 900px) 90vw, 44vw" />
+          <span>View illustrative framework <span aria-hidden="true">↗</span></span>
+        </a>
+      </section>
+
+      <section className={styles.supportingSection} id="market-research" aria-labelledby="research-title">
+        <div className={styles.sectionHeading}>
+          <h2 id="research-title">Research behind the recommendations.</h2>
+          <div className={styles.markets} aria-label="Markets researched">{markets.map(market => <span key={market}>{market}</span>)}</div>
+        </div>
+        <div className={styles.researchGrid}>
+          {research.map(item => <article className={styles.researchCard} key={item.title}>
+            <a className={styles.researchVisual} href={item.image} target="_blank" rel="noreferrer" aria-label={item.action + " in a new tab"}>
+              <Image src={item.image} alt={item.alt} width={item.width} height={item.height} sizes="(max-width: 740px) 90vw, 44vw" />
+              <span>{item.action} <span aria-hidden="true">↗</span></span>
+            </a>
+            <div className={styles.cardCopy}><h3>{item.title}</h3><p>{item.description}</p></div>
+          </article>)}
+        </div>
+      </section>
+
+      <section className={styles.supportingSection} id="sales-support" aria-labelledby="sales-title">
+        <div className={styles.sectionHeading}><h2 id="sales-title">Sales support &amp; team collaboration.</h2></div>
+        <div className={styles.operationsGrid}>
+          <article className={styles.teamCard}>
+            <h3>Customer materials &amp; buyer meetings</h3>
+            <p>Developed customer-facing materials and supported buyer meetings in collaboration with teams across the business.</p>
+            <ul className={styles.teamList} aria-label="Teams collaborated with">{teams.map(team => <li key={team}>{team}</li>)}</ul>
+          </article>
+          <article className={styles.operationsCard}>
+            <h3>Sales operations &amp; order workflow</h3>
+            <p>Supported international customer orders, invoices, and credits. Created an order-processing workflow and presented it to the team manager.</p>
+            <ul className={styles.operationsList} aria-label="International sales operations"><li>Customer orders</li><li>Invoices</li><li>Credits</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <p className={styles.confidentiality}>Frameworks are conceptual illustrations recreated for this portfolio. Internal data, exact pricing, customer information, and unreleased strategy have been omitted.</p>
+      <nav className={styles.bottomNav} aria-label="Continue exploring">
+        <Link href="/#selected-work"><span aria-hidden="true">←</span> Back to projects</Link>
+        <Link href="/#connect">Let&apos;s connect <span aria-hidden="true">→</span></Link>
+      </nav>
+    </div>
+  </div>;
 }

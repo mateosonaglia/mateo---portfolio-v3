@@ -1,170 +1,181 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import styles from "./leadership.module.css";
+
+export const metadata: Metadata = {
+  title: "AMA | Leadership & Community Building",
+  description: "Leading a 50+ member marketing chapter, organizing a New York career trip, and connecting Cal Lutheran students with industry through speaker events, competitions, and partnerships.",
+};
+
+const semesterEvents = [
+  {
+    id: "joergen-aaboe",
+    title: "Building a Career in Marketing: From Idea to Impact",
+    speaker: "Joergen Aaboe",
+    date: "September 2026",
+    role: "President · Event Planning & Coordination",
+    description: "Brought Joergen Aaboe to campus for a conversation about building a marketing career. Worked with the executive team on speaker coordination, promotion, and event delivery.",
+    image: "/images/ama-joergen-group.webp",
+    alt: "Students and Joergen Aaboe together after the AMA marketing career event",
+    width: 2048,
+    height: 1536,
+    position: "50% 65%",
+    link: "https://www.instagram.com/p/Ddpp_04PIWy/",
+    extraImage: "/images/ama-joergen-room.webp",
+    extraLabel: "View the event room",
+  },
+  {
+    id: "alan-cohen",
+    title: "Lessons from the Marketing C-Suite",
+    speaker: "Alan Cohen",
+    date: "November 2026",
+    role: "President · Event Host & Moderator",
+    description: "Organized and moderated a fireside chat with former CMO Alan Cohen, working with the executive team and university partners to bring a senior marketing perspective to students.",
+    image: "/images/ama-alan-group.webp",
+    alt: "Alan Cohen, Mateo, and students after the Lessons from the Marketing C-Suite fireside chat",
+    width: 2048,
+    height: 750,
+    position: "50% 50%",
+    link: "https://www.instagram.com/p/DgLVqTImN2E/?img_index=1",
+    extraImage: "/images/ama-alan-banner.webp",
+    extraLabel: "View the event banner",
+  },
+];
+
+const otherEvents = [
+  {
+    title: "AMA × Cheesecake Factory Creator Challenge",
+    date: "January 29, 2026",
+    role: "President · Event Lead",
+    image: "/images/creator-challenge.jpg",
+    alt: "AMA students and Cheesecake Factory guests at the Creator Challenge",
+    description: "Led more than a month of planning with the executive team, university stakeholders, and The Cheesecake Factory’s marketing team. Five student teams pitched Bowls & Bites campaign concepts for Gen Z directly to the company’s CMO and senior marketing leaders.",
+    highlights: ["Five student teams", "Winning team invited to develop its concept further", "Positive feedback on creativity and strategic depth"],
+    photos: [
+      { href: "/images/community-event.jpg", label: "Presentation photo" },
+      { href: "/images/ama-event.jpg", label: "Student participation photo" },
+    ],
+  },
+  {
+    title: "Life After CLU Alumni Career Panel",
+    date: "March 26, 2026",
+    role: "President · Event Lead & Co-Moderator",
+    image: "/images/leadership.jpg",
+    alt: "Cal Lutheran alumni and students at the Life After CLU career panel",
+    description: "Led speaker outreach, event coordination, and co-moderation with the executive team. Four alumni shared practical experiences across marketing, sales, account management, and partnerships with approximately 30 students.",
+    highlights: ["4 alumni speakers", "Approximately 30 students", "Career advice and alumni connections"],
+    photos: [],
+  },
+  {
+    title: "Matthew’s Leadership Forum Collaboration",
+    date: "April 23, 2026",
+    role: "President · Student Engagement & Promotion",
+    image: "/images/networking-event-2.png",
+    alt: "Students and industry professionals at Matthew’s Leadership Forum",
+    description: "Partnered with Student Senate and Matthew’s Leadership Forum on a campus networking event. Supported student promotion, professional outreach, and event-day coordination with the executive team.",
+    highlights: ["50+ students", "25 professionals", "Networking and mentorship"],
+    photos: [],
+  },
+  {
+    title: "AMA Marketing Masterclass: Agency vs. In-House Marketing",
+    date: "November 6, 2025",
+    role: "Vice President · Event Support & Planning",
+    image: "/images/ama-community.jpg",
+    alt: "AMA Marketing Masterclass attendees",
+    description: "Supported planning and delivery of a guest speaker event with Josh Rosen, Founder of TRG Sports & Entertainment, covering sports marketing, brand partnerships, the creator economy, and entrepreneurship.",
+    highlights: ["Industry guest speaker", "Agency and in-house career paths", "Executive team collaboration"],
+    photos: [],
+  },
+];
 
 export default function LeadershipPage() {
-  return <div className="leadership-page">
-    <section className="case-hero leadership-hero shell">
-      <div>
-        <p className="eyebrow">Case study 02 · Leadership</p>
-        <h1>Leadership &amp; Community Building</h1>
-        <p className="hero-lede">American Marketing Association · California Lutheran University Chapter</p>
-      </div>
-      <div className="case-meta">
-        <div><b>Role</b><span>Vice President, then President</span></div>
-        <div><b>Focus</b><span>Leadership · Events · Partnerships · Engagement</span></div>
-        <div><b>Scope</b><span>Campus-Wide Programming &amp; Professional Development</span></div>
-      </div>
-    </section>
-
-    <section className="leadership-mission shell">
-      <div className="story-copy">
-        <p className="eyebrow">The mission</p>
-        <h2>Creating access to real-world professional experiences.</h2>
-        <p>As President of the American Marketing Association at Cal Lutheran, I lead a student executive team focused on creating professional development experiences, strengthening campus engagement, and connecting students with brands, alumni, and industry professionals.</p>
-        <p>The transition from Vice President to President brought responsibility for chapter programming, partnerships, and event execution, working closely with the executive team and university partners.</p>
-      </div>
-      <div className="mission-visual">
-        <Image src="/images/ama-logo.png" alt="American Marketing Association logo" width={1024} height={1024}/>
-      </div>
-    </section>
-
-    <section className="progression-section leadership-progression">
-      <div className="shell">
-        <div className="chapter-heading">
-          <p className="eyebrow">Leadership progression</p>
-          <h2>From Vice President to President</h2>
-          <p>Growing from event support to leading a student team, building partnerships, and shaping campus-wide professional experiences.</p>
+  return <div className={styles.page}>
+    <div className="shell">
+      <Link className={styles.backLink} href="/#selected-work"><span aria-hidden="true">←</span> All projects</Link>
+      <header className={styles.hero}>
+        <div>
+          <p className={styles.eyebrow}>American Marketing Association · Cal Lutheran</p>
+          <h1>Leadership &amp; Community Building</h1>
+          <p className={styles.intro}>Lead a 50+ member chapter and its student executive team, building relationships with industry professionals and university partners. The work spans career trips, speaker events, competitions, promotion, and the planning that brings each experience together.</p>
         </div>
-        <div className="progression-grid">
-          <article>
-            <span>January 2026 to Present</span>
-            <h3>President</h3>
-            <ul>
-              <li>Lead a student executive team in planning and executing campus-wide AMA initiatives</li>
-              <li>Coordinate timelines, logistics, promotion, and stakeholder communication</li>
-              <li>Oversee partnerships, brand presence, and professional development programming</li>
-              <li>Led AMA’s most ambitious event since its campus relaunch</li>
-            </ul>
-          </article>
-          <article>
-            <span>May to December 2025</span>
-            <h3>Vice President</h3>
-            <ul>
-              <li>Supported events, guest speakers, and campus programming</li>
-              <li>Collaborated with the executive board on event concepts, partnerships, and engagement strategy</li>
-              <li>Contributed to member growth, internal operations, and event execution</li>
-              <li>Helped strengthen AMA&apos;s presence during its relaunch phase</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
+        <a className={styles.chapterLink} href="https://www.instagram.com/amacallutheran/" target="_blank" rel="noreferrer">
+          <Image src="/images/ama-logo.png" alt="American Marketing Association logo" width={1024} height={1024} sizes="(max-width: 700px) 64px, 100px" />
+          <span>AMA on Instagram <span aria-hidden="true">↗</span></span>
+        </a>
+      </header>
 
-    <section className="featured-events-section">
-      <div className="shell featured-events-intro">
-        <p className="eyebrow">Featured events &amp; campaigns</p>
-        <h2>Building bridges to professional opportunity</h2>
-        <p>Selected initiatives that connected students with brands, alumni, leaders, and professional opportunities.</p>
+      <div className={styles.leadershipStrip} aria-label="Leadership experience">
+        <div><strong>President</strong><span>January 2026 to Present</span><p>Lead the executive team, chapter programming, partnerships, timelines, and event execution.</p></div>
+        <div><strong>Vice President</strong><span>May to December 2025</span><p>Supported the chapter’s relaunch through guest speakers, event planning, member engagement, and internal operations.</p></div>
       </div>
 
-      <article className="featured-event shell">
-        <div className="featured-event-heading"><p className="eyebrow">Career exploration · October 2026</p><h2>New York City Career Trip</h2><p>President · Trip Lead · Relationship Building</p></div>
-        <div className="story-copy"><h3>Outreach, planning, and on-site coordination</h3><p>I initiated and led a career trip connecting AMA members with professionals at five organizations: Hightouch, Ogilvy, Google, the NFL, and Chubb. The role covered outreach, logistics, member preparation, and on-site execution with university and industry partners.</p><p>The trip brought students into conversations about marketing, business, and career paths; and put relationship building at the center of the experience.</p></div>
-      </article>
-      <article className="featured-event shell">
-        <div className="featured-event-heading"><p className="eyebrow">Fireside chat · November 2026</p><h2>Lessons from the Marketing C-Suite</h2><p>President · Event Host · Moderator</p></div>
-        <div className="story-copy"><p>I moderated a conversation with former CMO Alan Cohen, working with our executive team and university partners to bring an experienced marketing leader’s perspective to students.</p></div>
-      </article>
+      <nav className={styles.sectionNav} aria-label="AMA project sections">
+        <a href="#nyc-career-trip">NYC career trip <span aria-hidden="true">↓</span></a>
+        <a href="#semester-events">This semester <span aria-hidden="true">↓</span></a>
+        <a href="#more-events">More events <span aria-hidden="true">↓</span></a>
+      </nav>
 
-      <article className="featured-event shell">
-        <div className="featured-event-heading">
-          <p className="eyebrow">Featured event · January 29, 2026</p>
-          <h2>AMA × Cheesecake Factory Creator Challenge</h2>
-          <p>President · Event Lead · Executive Team Coordinator</p>
+      <section className={styles.trip} id="nyc-career-trip" aria-labelledby="trip-title">
+        <a className={styles.tripImage} href="/images/ama-google-career-trip.webp" target="_blank" rel="noreferrer" aria-label="View the AMA New York career trip group photo at Google">
+          <Image src="/images/ama-google-career-trip.webp" alt="AMA career trip group visiting Google in New York City" width={1400} height={1050} sizes="(max-width: 900px) 92vw, 50vw" priority />
+        </a>
+        <div className={styles.tripCopy}>
+          <p className={styles.eyebrow}>Featured experience · October 2026</p>
+          <h2 id="trip-title">New York City Career Trip</h2>
+          <p className={styles.role}>President · Trip Lead · Relationship Building</p>
+          <p>Initiated and led a career trip connecting AMA members with professionals at five organizations. Coordinated outreach, logistics, member preparation, and on-site execution with university and industry partners.</p>
+          <ul className={styles.organizations} aria-label="Organizations visited">
+            {["Hightouch", "Ogilvy", "Google", "NFL", "Chubb"].map(name => <li key={name}>{name}</li>)}
+          </ul>
+          <p className={styles.tripNote}>Direct conversations about marketing, business, and career paths, with relationship building at the center of the experience.</p>
         </div>
-        <div className="featured-event-layout">
-          <div className="creator-gallery">
-            <Image className="creator-main" src="/images/creator-challenge.jpg" alt="Students, AMA leaders, and Cheesecake Factory guests at the Creator Challenge" width={1200} height={900}/>
-            <Image src="/images/community-event.jpg" alt="Mateo presenting at the Creator Challenge" width={1200} height={900}/>
-            <Image src="/images/ama-event.jpg" alt="Students participating in the Creator Challenge" width={1200} height={900}/>
-          </div>
-          <div className="featured-event-copy">
-            <div className="story-copy">
-              <h3>A professional brief became a shared learning experience</h3>
-              <p>This flagship event marked the most ambitious initiative hosted by AMA since its relaunch. In partnership with The Cheesecake Factory&apos;s marketing team, students developed and pitched campaign concepts for the Bowls &amp; Bites Menu to Gen Z audiences.</p>
-              <p>I led more than one month of event strategy and planning, coordinating the executive team, university stakeholders, and brand partners. The event brought five teams together to present directly to the company&apos;s CMO and senior marketing leaders.</p>
+      </section>
+
+      <section className={styles.eventsSection} id="semester-events" aria-labelledby="semester-title">
+        <div className={styles.sectionHeading}><h2 id="semester-title">This semester’s speaker events.</h2><span>Fall 2026</span></div>
+        <div className={styles.eventGrid}>
+          {semesterEvents.map(event => <article className={styles.eventCard} key={event.id}>
+            <a className={styles.eventImage} href={event.link} target="_blank" rel="noreferrer" aria-label={`See ${event.title} with ${event.speaker} on Instagram`}>
+              <Image src={event.image} alt={event.alt} width={event.width} height={event.height} sizes="(max-width: 700px) 92vw, 45vw" style={{ objectPosition: event.position }} />
+              <span className={styles.imageLink} aria-hidden="true">View event ↗</span>
+            </a>
+            <div className={styles.cardCopy}>
+              <p className={styles.date}>{event.date}</p>
+              <h3>{event.title}</h3>
+              <p className={styles.speaker}>With {event.speaker}</p>
+              <p className={styles.role}>{event.role}</p>
+              <p>{event.description}</p>
+              <div className={styles.cardLinks}>
+                <a href={event.link} target="_blank" rel="noreferrer">View on Instagram <span aria-hidden="true">↗</span></a>
+                <a href={event.extraImage} target="_blank" rel="noreferrer">{event.extraLabel} <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
-            <div className="impact-card">
-              <h3>Event impact</h3>
-              <ul>
-                <li>Strong student turnout, including attendance by the Dean of the School of Management</li>
-                <li>Positive feedback from brand leaders on the creativity and strategic depth of student pitches</li>
-                <li>Winning team selected to continue developing its concept with the brand</li>
-              </ul>
-            </div>
-          </div>
+          </article>)}
         </div>
-        <p className="strategic-takeaway event-section-takeaway">This event set the strategic direction for my presidency, establishing AMA at Cal Lutheran as a platform for real-world, brand-driven learning experiences.</p>
-      </article>
+      </section>
 
-      <article className="featured-event featured-event-secondary shell">
-        <div className="featured-event-heading">
-          <p className="eyebrow">Professional development · March 26, 2026</p>
-          <h2>Life After CLU Alumni Career Panel</h2>
-          <p>President · Event Lead · Co-Moderator</p>
-        </div>
-        <div className="panel-event-layout">
-          <Image src="/images/leadership.jpg" alt="Life After CLU alumni career panel" width={1200} height={900}/>
-          <div className="story-copy">
-            <h3>Relatable perspective for the transition after college</h3>
-            <p>Four alumni returned to campus to share honest, practical stories about career transitions across marketing, sales, account management, and partnerships. I led speaker outreach, event coordination, and co-moderation while working with the executive team to create a conversation that felt useful, relatable, and career-focused.</p>
-            <p>Approximately 30 students gained direct advice, new alumni connections, and a clearer view of possible career paths after graduation.</p>
-            <p className="panel-impact"><b>Impact:</b> Four alumni speakers and approximately 30 students connected through practical advice, professional storytelling, and career guidance.</p>
-          </div>
-        </div>
-        <p className="strategic-takeaway event-section-takeaway">This event reinforced AMA’s role in helping students bridge the gap between college and career through alumni mentorship, professional storytelling, and practical career guidance.</p>
-      </article>
-    </section>
-
-    <section className="leadership-highlights-section">
-      <div className="shell">
-        <div className="chapter-heading highlights-heading">
-          <p className="eyebrow">Additional leadership highlights</p>
-          <h2>Extending professional access through connection</h2>
-        </div>
-        <div className="leadership-highlights-grid">
-          <article className="leadership-highlight-card">
-            <Image src="/images/networking-event-2.png" alt="Students and professionals connecting at Matthew's Leadership Forum collaboration" width={1834} height={1016}/>
-            <div>
-              <p className="highlight-date">April 23, 2026</p>
-              <h3>Matthew&apos;s Leadership Forum Collaboration</h3>
-              <p className="highlight-role">President · Student Engagement &amp; Promotion Lead</p>
-              <p>In collaboration with Student Senate and Matthew&apos;s Leadership Forum, this campus-wide event connected students with professionals across multiple industries for open networking, mentorship, leadership development, and career exploration. I supported student promotion, professional outreach, and event-day coordination with the executive team.</p>
-              <p className="highlight-impact"><b>Impact:</b> Helped drive turnout of 50+ students and 25 professionals while expanding student access to professional relationships.</p>
+      <section className={styles.eventsSection} id="more-events" aria-labelledby="more-title">
+        <div className={styles.sectionHeading}><h2 id="more-title">More events &amp; collaborations.</h2></div>
+        <div className={styles.eventGrid}>
+          {otherEvents.map(event => <article className={styles.compactCard} key={event.title}>
+            <a href={event.image} target="_blank" rel="noreferrer" aria-label={`View the ${event.title} photo`}><Image src={event.image} alt={event.alt} width={1200} height={900} sizes="(max-width: 700px) 92vw, 180px" /></a>
+            <div className={styles.cardCopy}>
+              <p className={styles.date}>{event.date}</p>
+              <h3>{event.title}</h3>
+              <p className={styles.role}>{event.role}</p>
+              <p>{event.description}</p>
+              <ul className={styles.highlights}>{event.highlights.map(item => <li key={item}>{item}</li>)}</ul>
+              {event.photos.length > 0 && <div className={styles.cardLinks}>{event.photos.map(photo => <a href={photo.href} target="_blank" rel="noreferrer" key={photo.href}>{photo.label} <span aria-hidden="true">↗</span></a>)}</div>}
             </div>
-          </article>
-          <article className="leadership-highlight-card">
-            <Image src="/images/ama-community.jpg" alt="AMA Marketing Masterclass attendees" width={1170} height={869}/>
-            <div>
-              <p className="highlight-date">November 6, 2025</p>
-              <h3>AMA Marketing Masterclass: Agency vs. In-House Marketing</h3>
-              <p className="highlight-role">Vice President · Event Support &amp; Planning</p>
-              <p>This guest speaker event brought Josh Rosen, Founder of TRG Sports &amp; Entertainment, to campus to share insight across sports marketing, brand partnerships, the creator economy, and entrepreneurship. As Vice President, I supported planning and event execution with the AMA executive team.</p>
-              <p className="highlight-impact"><b>Impact:</b> Helped students explore agency, in-house, and creator-led marketing career paths through industry perspective.</p>
-            </div>
-          </article>
+          </article>)}
         </div>
-      </div>
-    </section>
-
-    <section className="leadership-closing shell">
-      <p className="eyebrow">The takeaway</p>
-      <h2>A year of chapter leadership.</h2>
-      <p>The chapter’s work depends on a committed executive team and strong relationships with university and industry partners. Together, those efforts give students direct access to professionals, practical marketing experience, and a clearer view of possible career paths.</p>
-      <div className="button-row">
-        <Link className="button button-dark" href="/#selected-work">View More Projects</Link>
-        <Link className="text-link" href="/#connect">Connect with Mateo</Link>
-      </div>
-    </section>
+      </section>
+      <p className={styles.teamCredit}>Built with a committed executive team and university and industry partners, creating access to professional conversations and practical marketing experience.</p>
+      <nav className={styles.bottomNav} aria-label="Continue exploring">
+        <Link href="/#selected-work"><span aria-hidden="true">←</span> Back to projects</Link>
+        <Link href="/#connect">Let&apos;s connect <span aria-hidden="true">→</span></Link>
+      </nav>
+    </div>
   </div>;
 }

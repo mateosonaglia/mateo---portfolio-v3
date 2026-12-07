@@ -1,0 +1,84 @@
+.page { padding:32px 0 48px; }
+.page h1,.page h2,.page h3 { margin-top:0; }
+.page h1 { max-width:850px; margin-bottom:16px; font-size:clamp(36px,4vw,56px); line-height:1.08; letter-spacing:-.045em; }
+.page h2 { font-size:clamp(25px,2.5vw,34px); line-height:1.15; letter-spacing:-.03em; }
+.page p { line-height:1.65; }
+.backLink,.bottomNav a { display:inline-flex; align-items:center; gap:10px; color:var(--blue); font-size:13px; font-weight:750; }
+.backLink:hover,.bottomNav a:hover,.cardLinks a:hover,.sectionNav a:hover { color:var(--amber); }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) 170px; gap:48px; align-items:center; padding:28px 0 24px; }
+.eyebrow { color:var(--blue); font-size:11px; text-transform:uppercase; letter-spacing:.09em; font-weight:800; margin-bottom:14px; }
+.intro { max-width:850px; color:var(--muted); font-size:16px; margin-bottom:0; }
+.chapterLink { display:flex; flex-direction:column; align-items:center; gap:12px; color:var(--blue); font-size:12px; font-weight:750; text-align:center; }
+.chapterLink img { display:block; width:100px; height:100px; object-fit:contain; border-radius:10px; }
+.chapterLink:hover { color:var(--amber); }
+.leadershipStrip { display:grid; grid-template-columns:1fr 1fr; gap:28px; padding:20px 24px; border:1px solid var(--rule); border-radius:12px; background:var(--white); }
+.leadershipStrip strong { color:var(--blue); font-size:16px; margin-right:12px; }
+.leadershipStrip span { display:inline-block; color:var(--muted); font-size:11px; }
+.leadershipStrip p { margin:7px 0 0; font-size:13px; color:var(--muted); }
+.sectionNav { display:flex; flex-wrap:wrap; gap:24px; padding:16px 0; margin:14px 0 24px; border-bottom:1px solid var(--rule); }
+.sectionNav a { display:inline-flex; align-items:center; gap:12px; font-size:13px; font-weight:750; color:var(--blue); }
+.trip { display:grid; grid-template-columns:1.1fr 1fr; gap:30px; overflow:hidden; border:1px solid var(--rule); border-top:3px solid var(--amber); border-radius:14px; background:var(--white); scroll-margin-top:24px; }
+.tripImage { display:block; min-width:0; }
+.tripImage img { display:block; width:100%; height:100%; min-height:350px; max-height:420px; object-fit:cover; object-position:50% 68%; }
+.tripCopy { align-self:center; padding:26px 28px 26px 0; min-width:0; }
+.tripCopy h2 { margin-bottom:12px; }
+.tripCopy>p:not(.eyebrow):not(.role) { font-size:14px; color:var(--muted); }
+.role { color:var(--blue); font-size:11px; font-weight:750; line-height:1.5; margin-bottom:12px; }
+.organizations { display:flex; flex-wrap:wrap; gap:7px; list-style:none; padding:0; margin:18px 0; }
+.organizations li { padding:6px 10px; border-radius:6px; background:#edf1f3; color:var(--blue); font-size:12px; font-weight:700; }
+.tripCopy .tripNote { font-size:12px!important; margin-bottom:0; }
+.eventsSection { padding-top:32px; scroll-margin-top:24px; }
+.sectionHeading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:20px; }
+.sectionHeading h2 { font-size:clamp(24px,2.2vw,30px); margin-bottom:0; }
+.sectionHeading>span { font-size:12px; color:var(--blue); font-weight:650; }
+.eventGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.eventCard,.compactCard { min-width:0; overflow:hidden; border:1px solid var(--rule); border-radius:12px; background:var(--white); }
+.eventImage { display:block; position:relative; overflow:hidden; }
+.eventImage img { display:block; width:100%; height:235px; object-fit:cover; }
+.imageLink { position:absolute; right:12px; bottom:12px; border-radius:6px; background:#fffefaf2; color:var(--blue); padding:7px 10px; font-size:11px; font-weight:750; }
+.eventImage:hover .imageLink { background:var(--blue); color:white; }
+.cardCopy { display:flex; flex-direction:column; align-items:start; padding:22px; min-width:0; }
+.cardCopy .date { color:var(--amber); font-size:10px; text-transform:uppercase; letter-spacing:.06em; font-weight:800; margin-bottom:8px; }
+.cardCopy h3 { font-size:23px; line-height:1.2; letter-spacing:-.025em; margin-bottom:8px; }
+.cardCopy .speaker { color:var(--ink); font-size:15px; font-weight:650; margin-bottom:10px; }
+.cardCopy .role { font-size:11px; }
+.cardCopy>p:not(.date):not(.speaker):not(.role) { color:var(--muted); font-size:13px; margin-bottom:16px; }
+.cardLinks { display:flex; flex-wrap:wrap; gap:12px 18px; margin-top:auto; }
+.cardLinks a { color:var(--blue); font-size:11px; font-weight:750; }
+.compactCard { display:grid; grid-template-columns:155px minmax(0,1fr); }
+.compactCard>a { min-width:0; background:var(--mist); }
+.compactCard>a img { display:block; width:100%; height:100%; object-fit:cover; }
+.compactCard .cardCopy { padding:20px; }
+.compactCard h3 { font-size:19px; }
+.highlights { padding-left:16px; margin:0 0 16px; color:var(--blue); font-size:12px; line-height:1.6; }
+.highlights li+li { margin-top:4px; }
+.teamCredit { max-width:900px; color:var(--muted); font-size:12px; margin:26px 0 0; }
+.bottomNav { display:flex; justify-content:space-between; flex-wrap:wrap; gap:20px; padding-top:22px; margin-top:22px; border-top:1px solid var(--rule); }
+@media(max-width:1100px) {
+  .compactCard { grid-template-columns:1fr; }
+  .compactCard>a img { height:180px; object-position:50% 35%; }
+}
+@media(max-width:900px) {
+  .trip { grid-template-columns:1fr; gap:0; }
+  .tripImage img { height:320px; min-height:0; max-height:none; }
+  .tripCopy { padding:24px; }
+}
+@media(max-width:700px) {
+  .page { padding:24px 0 36px; }
+  .hero { grid-template-columns:1fr; gap:20px; padding:24px 0; }
+  .page h1 { font-size:clamp(34px,7vw,44px); }
+  .chapterLink { flex-direction:row; justify-self:start; gap:14px; }
+  .chapterLink img { width:64px; height:64px; }
+  .leadershipStrip { grid-template-columns:1fr; gap:18px; padding:20px; }
+  .leadershipStrip>div+div { border-top:1px solid var(--rule); padding-top:16px; }
+  .sectionNav { gap:14px 20px; }
+  .sectionNav a { font-size:12px; gap:8px; }
+  .tripImage img { height:auto; aspect-ratio:4/3; object-fit:cover; }
+  .tripCopy { padding:22px; }
+  .eventGrid { grid-template-columns:1fr; gap:18px; }
+  .eventsSection { padding-top:28px; }
+  .eventImage img { height:auto; aspect-ratio:16/9; }
+  .cardCopy { padding:20px; }
+  .cardCopy h3 { font-size:22px; }
+  .compactCard>a img { height:auto; aspect-ratio:16/9; }
+}

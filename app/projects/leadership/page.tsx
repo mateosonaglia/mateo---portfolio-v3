@@ -16,6 +16,9 @@ const semesterEvents = [
     date: "September 2026",
     role: "President · Event Planning & Coordination",
     description: "Brought Joergen Aaboe to campus for a conversation about building a marketing career. Worked with the executive team on speaker coordination, promotion, and event delivery.",
+    attendance: "50+ students",
+    takeaway: "Students valued the engaging discussion and the reminder that a marketing career does not have to follow a linear path.",
+    feedback: "Joergen praised the student engagement, event promotion, and planning.",
     image: "/images/ama-joergen-group.webp",
     alt: "Students and Joergen Aaboe together after the AMA marketing career event",
     width: 2048,
@@ -32,6 +35,9 @@ const semesterEvents = [
     date: "November 2026",
     role: "President · Event Host & Moderator",
     description: "Organized and moderated a fireside chat with former CMO Alan Cohen, working with the executive team and university partners to bring a senior marketing perspective to students.",
+    attendance: "About 35 students",
+    takeaway: "Students gained practical career insights from a marketing leader who has held CMO roles across multiple companies.",
+    feedback: "Alan praised the event’s professionalism, preparation, and the moderation that guided the conversation.",
     image: "/images/ama-alan-group.webp",
     alt: "Alan Cohen, Mateo, and students after the Lessons from the Marketing C-Suite fireside chat",
     width: 2048,
@@ -124,12 +130,18 @@ export default function LeadershipPage() {
           <p className={styles.eyebrow}>Featured experience · October 2026</p>
           <h2 id="trip-title">New York City Career Trip</h2>
           <p className={styles.role}>President · Trip Lead · Relationship Building</p>
-          <p>Initiated and led a career trip connecting AMA members with professionals at five organizations. Coordinated outreach, logistics, member preparation, and on-site execution with university and industry partners.</p>
+          <p>Conceived the trip, pitched it to the School of Management dean, and led planning, company outreach, fundraising, promotion, and on-site execution. Brought 10 students and the dean to New York for visits to Hightouch, Ogilvy, Google, the NFL, and Chubb.</p>
+          <p>Conversations with senior leaders and early-career professionals offered a firsthand look at how these companies operate and the career paths within them.</p>
           <ul className={styles.organizations} aria-label="Organizations visited">
             {["Hightouch", "Ogilvy", "Google", "NFL", "Chubb"].map(name => <li key={name}>{name}</li>)}
           </ul>
-          <p className={styles.tripNote}>Direct conversations about marketing, business, and career paths, with relationship building at the center of the experience.</p>
+          <p className={styles.tripNote}><strong>Dean’s feedback:</strong> Described the trip as the highlight of his year.</p>
         </div>
+        <dl className={styles.tripStats} aria-label="Career trip at a glance">
+          <div><dt>Students</dt><dd>10</dd></div>
+          <div><dt>Company visits</dt><dd>5</dd></div>
+          <div><dt>Joined by</dt><dd className={styles.deanStat}>School of Management Dean</dd></div>
+        </dl>
       </section>
 
       <section className={styles.eventsSection} id="semester-events" aria-labelledby="semester-title">
@@ -146,6 +158,11 @@ export default function LeadershipPage() {
               <p className={styles.speaker}>With {event.speaker}</p>
               <p className={styles.role}>{event.role}</p>
               <p>{event.description}</p>
+              <div className={styles.eventOutcomes}>
+                <p className={styles.attendance}><strong>{event.attendance}</strong><span>Estimated attendance</span></p>
+                <p><strong>Student takeaways:</strong> {event.takeaway}</p>
+                <p><strong>Speaker feedback:</strong> {event.feedback}</p>
+              </div>
               <div className={styles.cardLinks}>
                 <a href={event.link} target="_blank" rel="noreferrer">View on Instagram <span aria-hidden="true">↗</span></a>
                 <a href={event.extraImage} target="_blank" rel="noreferrer">{event.extraLabel} <span aria-hidden="true">↗</span></a>

@@ -14,7 +14,7 @@ const nav = [
   ["Home", "/"],
   ["Projects", "/#selected-work"],
   ["Resume", "/resume"],
-  ["Contact", "/contact"],
+  ["Contact", "/#connect"],
 ];
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -26,7 +26,7 @@ export default function Home() {
     </section>
 
     <section className="section shell closing portfolio-closing" id="connect" aria-labelledby="connect-heading">
-      <h2 id="connect-heading">Let&apos;s talk.</h2>
+      <h2 id="connect-heading">Let&apos;s connect.</h2>
       <p>For career opportunities, projects, and collaborations.</p>
       <div className="closing-actions">
         <a className="button button-primary" href="mailto:mateosonaglia12@gmail.com">Email me <span aria-hidden="true">→</span></a>

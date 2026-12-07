@@ -10,70 +10,51 @@ export const metadata: Metadata = {
 
 const campaigns = [
   {
-    name: "Crawford’s Social",
-    category: "Local Dining",
-    description: "A restaurant feature introducing Crawford’s Social to the campus community.",
-    image: "/images/local-crawfords-social.webp",
-    link: "https://www.instagram.com/reel/Dgl5H6MtBcY/",
+    "name": "Crawford’s Social",
+    "image": "/images/local-crawfords-social.webp",
+    "link": "https://www.instagram.com/reel/Dgl5H6MtBcY/"
   },
   {
-    name: "Brazzos Pizza",
-    category: "Local Dining",
-    description: "A local pizza spot featured through the SOM-thing Local series.",
-    image: "/images/local-brazzos-pizza.webp",
-    link: "https://www.instagram.com/p/DgTytgchaV4/",
+    "name": "Brazzos Pizza",
+    "image": "/images/local-brazzos-pizza.webp",
+    "link": "https://www.instagram.com/p/DgTytgchaV4/"
   },
   {
-    name: "Honey Cup Coffee",
-    category: "Cafés & Study Spots",
-    description: "A coffee shop feature helping students discover a local business.",
-    image: "/images/local-honey-cup.webp",
-    link: "https://www.instagram.com/p/DfjEQPOFcd7/",
+    "name": "3 Amigos",
+    "image": "/images/three-amigos.png",
+    "link": "https://www.instagram.com/p/DXGOGH3iGDF/"
   },
   {
-    name: "3 Amigos",
-    category: "Local Dining",
-    description: "Local dining feature connecting a neighborhood favorite with campus audiences.",
-    image: "/images/three-amigos.png",
-    link: "https://www.instagram.com/p/DXGOGH3iGDF/",
+    "name": "Five07",
+    "image": "/images/local-five07.png",
+    "link": "https://www.instagram.com/p/DRbWmDxgIjr/"
   },
   {
-    name: "Carrara Pastries",
-    category: "Cafés & Study Spots",
-    description: "Café-style feature highlighting a local spot students can discover and revisit.",
-    image: "/images/local-carrara-pastries.png",
-    link: "https://www.instagram.com/reel/DZWjJhFE-ye/",
+    "name": "Carrara Pastries",
+    "image": "/images/local-carrara-pastries.png",
+    "link": "https://www.instagram.com/reel/DZWjJhFE-ye/"
   },
   {
-    name: "Five07",
-    category: "Cafés & Study Spots",
-    description: "Student-friendly coffee stop featured through a recognizable short-form format.",
-    image: "/images/local-five07.png",
-    link: "https://www.instagram.com/p/DRbWmDxgIjr/",
+    "name": "Honey Cup Coffee",
+    "image": "/images/local-honey-cup.webp",
+    "link": "https://www.instagram.com/p/DfjEQPOFcd7/"
   },
   {
-    name: "Purrlandia",
-    category: "Student-Friendly Experiences",
-    description: "Playful local experience framed around student life and discovery.",
-    image: "/images/local-purrlandia.png",
-    link: "https://www.instagram.com/p/DTcBxw4lvVh/",
+    "name": "Purrlandia",
+    "image": "/images/local-purrlandia.png",
+    "link": "https://www.instagram.com/p/DTcBxw4lvVh/"
   },
   {
-    name: "Breakers Sports Bar & Grill",
-    category: "Local Dining",
-    description: "Local restaurant feature built to strengthen visibility and community connection.",
-    image: "/images/local-breakers.png",
-    link: "https://www.instagram.com/p/DYydKOejl1x/",
+    "name": "Breakers Sports Bar & Grill",
+    "image": "/images/local-breakers.png",
+    "link": "https://www.instagram.com/p/DYydKOejl1x/"
   },
   {
-    name: "Ubatuba Açaí",
-    category: "Cafés & Study Spots",
-    description: "Bright, student-friendly feature connecting casual discovery with campus lifestyle.",
-    image: "/images/local-ubatuba-acai.png",
-    link: "https://www.instagram.com/p/DXTLz9AkaNI/",
-  },
+    "name": "Ubatuba Açaí",
+    "image": "/images/local-ubatuba-acai.png",
+    "link": "https://www.instagram.com/p/DXTLz9AkaNI/"
+  }
 ];
-
 
 const responsibilities = [
   {
@@ -136,12 +117,11 @@ export default function LocalGrowthPage() {
         <div className={styles.reelGrid}>
           {campaigns.map(campaign => <a className={styles.reelCard} href={campaign.link} target="_blank" rel="noreferrer" key={campaign.name} aria-label={`Watch the ${campaign.name} video on Instagram in a new tab`}>
             <div className={styles.reelPreview}>
-              <Image src={campaign.image} alt={`SOM-thing Local video thumbnail featuring ${campaign.name}`} width={900} height={1200} sizes="(max-width: 700px) 96px, 120px" />
+              <Image src={campaign.image} alt={`SOM-thing Local video thumbnail featuring ${campaign.name}`} width={900} height={1200} sizes="(max-width: 600px) 46vw, (max-width: 1100px) 40vw, 30vw" />
+              <span className={styles.playButton} aria-hidden="true">▶</span>
             </div>
             <div className={styles.reelCopy}>
-              <p className={styles.category}>{campaign.category}</p>
               <h3>{campaign.name}</h3>
-              <p>{campaign.description}</p>
               <strong>Watch video <span aria-hidden="true">↗</span></strong>
             </div>
           </a>)}

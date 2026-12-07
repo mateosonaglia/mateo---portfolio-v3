@@ -53,6 +53,11 @@ const campaigns = [
     "name": "Ubatuba Açaí",
     "image": "/images/local-ubatuba-acai.png",
     "link": "https://www.instagram.com/p/DXTLz9AkaNI/"
+  },
+  {
+    "name": "Imperial Garden",
+    "image": "/images/local-imperial-garden.webp",
+    "link": "https://www.instagram.com/p/DbzTpqij5E7/"
   }
 ];
 
@@ -111,7 +116,7 @@ export default function LocalGrowthPage() {
       <section className={styles.workSection} id="local-videos" aria-labelledby="videos-title">
         <div className={styles.galleryHeading}>
           <h2 id="videos-title">Local businesses, in focus.</h2>
-          <span>9 videos from the series</span>
+          <span>{campaigns.length} videos from the series</span>
         </div>
         <p className={styles.credit}>Produced collaboratively by the SOMBA team. My role spans project leadership, partnerships, content strategy, and creative direction, with hands-on editing on select pieces.</p>
         <div className={styles.reelGrid}>

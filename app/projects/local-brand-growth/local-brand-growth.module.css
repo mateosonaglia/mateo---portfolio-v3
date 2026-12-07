@@ -28,7 +28,6 @@
 .credit { color:var(--muted); max-width:900px; font-size:13px; margin-bottom:22px; }
 .reelGrid { display:grid; grid-template-columns:repeat(10,minmax(0,1fr)); gap:16px; }
 .reelCard { grid-column:span 2; }
-.reelCard:nth-child(6) { grid-column:2 / span 2; }
 .reelCard { display:flex; flex-direction:column; overflow:hidden; border:1px solid var(--rule); border-radius:12px; background:var(--white); min-width:0; transition:border-color .2s,box-shadow .2s; }
 .reelCard:hover { border-color:var(--amber); box-shadow:0 6px 18px #163a5f12; }
 .reelPreview { position:relative; overflow:hidden; aspect-ratio:3/4; background:var(--mist); }
@@ -47,7 +46,7 @@
 @media(max-width:1100px) {
   .hero { grid-template-columns:minmax(0,1fr) 140px; gap:30px; }
   .reelGrid { grid-template-columns:repeat(3,minmax(0,1fr)); }
-  .reelCard,.reelCard:nth-child(6) { grid-column:auto; }
+  .reelCard { grid-column:auto; }
   .roleGrid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
 }
 @media(max-width:700px) {

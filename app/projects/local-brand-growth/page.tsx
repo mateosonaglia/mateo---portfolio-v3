@@ -117,7 +117,7 @@ export default function LocalGrowthPage() {
         <div className={styles.reelGrid}>
           {campaigns.map(campaign => <a className={styles.reelCard} href={campaign.link} target="_blank" rel="noreferrer" key={campaign.name} aria-label={`Watch the ${campaign.name} video on Instagram in a new tab`}>
             <div className={styles.reelPreview}>
-              <Image src={campaign.image} alt={`SOM-thing Local video thumbnail featuring ${campaign.name}`} width={900} height={1200} sizes="(max-width: 600px) 46vw, (max-width: 1100px) 40vw, 30vw" />
+              <Image src={campaign.image} alt={`SOM-thing Local video thumbnail featuring ${campaign.name}`} width={900} height={1200} sizes="(max-width: 700px) 46vw, (max-width: 1100px) 30vw, 20vw" />
               <span className={styles.playButton} aria-hidden="true">▶</span>
             </div>
             <div className={styles.reelCopy}>

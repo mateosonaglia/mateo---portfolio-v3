@@ -113,7 +113,7 @@ export default function LeadershipPage() {
       </header>
 
       <div className={styles.leadershipStrip} aria-label="Leadership experience">
-        <div><strong>President</strong><span>January 2026 to Present</span><p>Lead the executive team, chapter programming, partnerships, timelines, and event execution.</p></div>
+        <div><strong>President</strong><span>January 2026 to Present</span><p>Set the chapter’s vision and growth strategy, lead the executive team, and shape programming, industry partnerships, and member engagement.</p></div>
         <div><strong>Vice President</strong><span>May to December 2025</span><p>Supported the chapter’s relaunch through guest speakers, event planning, member engagement, and internal operations.</p></div>
       </div>
 

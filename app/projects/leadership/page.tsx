@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import TripCarousel from "./trip-carousel";
 import styles from "./leadership.module.css";
 
 export const metadata: Metadata = {
@@ -123,25 +124,18 @@ export default function LeadershipPage() {
       </nav>
 
       <section className={styles.trip} id="nyc-career-trip" aria-labelledby="trip-title">
-        <a className={styles.tripImage} href="/images/ama-google-career-trip.webp" target="_blank" rel="noreferrer" aria-label="View the AMA New York career trip group photo at Google">
-          <Image src="/images/ama-google-career-trip.webp" alt="AMA career trip group visiting Google in New York City" width={1400} height={1050} sizes="(max-width: 900px) 92vw, 50vw" priority />
-        </a>
+        <TripCarousel />
         <div className={styles.tripCopy}>
           <p className={styles.eyebrow}>Featured experience · October 2026</p>
           <h2 id="trip-title">New York City Career Trip</h2>
           <p className={styles.role}>President · Trip Lead · Relationship Building</p>
-          <p>Conceived the trip, pitched it to the School of Management dean, and led planning, company outreach, fundraising, promotion, and on-site execution. Brought 10 students and the dean to New York for visits to Hightouch, Ogilvy, Google, the NFL, and Chubb.</p>
-          <p>Conversations with senior leaders and early-career professionals offered a firsthand look at how these companies operate and the career paths within them.</p>
+          <p>What began as an idea became a New York career immersion for 10 students and the Dean of Cal Lutheran’s School of Management. I pitched the trip to the Dean and led it from company outreach and fundraising through promotion, logistics, and on-site execution.</p>
+          <p>At Hightouch, Ogilvy, Google, the NFL, and Chubb, we connected with senior leaders and early-career professionals, explored how their businesses operate, and saw career possibilities beyond the classroom. Creating that access for my classmates and bringing the experience to life made this one of my most meaningful leadership experiences.</p>
           <ul className={styles.organizations} aria-label="Organizations visited">
             {["Hightouch", "Ogilvy", "Google", "NFL", "Chubb"].map(name => <li key={name}>{name}</li>)}
           </ul>
-          <p className={styles.tripNote}><strong>Dean’s feedback:</strong> Described the trip as the highlight of his year.</p>
+          <p className={styles.tripNote}>The Dean later described the trip as the highlight of his year.</p>
         </div>
-        <dl className={styles.tripStats} aria-label="Career trip at a glance">
-          <div><dt>Students</dt><dd>10</dd></div>
-          <div><dt>Company visits</dt><dd>5</dd></div>
-          <div><dt>Joined by</dt><dd className={styles.deanStat}>School of Management Dean</dd></div>
-        </dl>
       </section>
 
       <section className={styles.eventsSection} id="semester-events" aria-labelledby="semester-title">

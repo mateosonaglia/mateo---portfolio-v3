@@ -13,6 +13,7 @@ export default function Home() {
           <a className="button button-primary" href="#selected-work">Explore my work <span aria-hidden="true">→</span></a>
           <Link className="button button-secondary" href="/resume">View resume <span aria-hidden="true">→</span></Link>
         </div>
+        <a className="hero-linkedin" href="https://www.linkedin.com/in/mateo-sonaglia-0b5757264" target="_blank" rel="noopener noreferrer" aria-label="Mateo Sonaglia on LinkedIn (opens in a new tab)">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
       <figure className="hero-portrait portfolio-portrait">
         <div className="portrait-frame"><Image src="/images/mateo-headshot.webp" alt="Mateo Sonaglia wearing a navy blazer outdoors" fill priority unoptimized sizes="(max-width: 900px) 90vw, 38vw" /></div>

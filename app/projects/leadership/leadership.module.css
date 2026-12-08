@@ -11,20 +11,21 @@
 .chapterLink { display:flex; flex-direction:column; align-items:center; gap:12px; color:var(--blue); font-size:12px; font-weight:750; text-align:center; }
 .chapterLink img { display:block; width:100px; height:100px; object-fit:contain; border-radius:10px; }
 .chapterLink:hover { color:var(--amber); }
-.leadershipStrip { display:grid; grid-template-columns:1fr 1fr; gap:28px; padding:20px 24px; border:1px solid var(--rule); border-radius:12px; background:var(--white); }
+.leadershipStrip { display:grid; grid-template-columns:1fr 1fr; gap:28px; padding:20px 24px; border:1px solid var(--rule); border-radius:12px; background:var(--sand); }
 .leadershipStrip strong { color:var(--blue); font-size:16px; margin-right:12px; }
 .leadershipStrip span { display:inline-block; color:var(--muted); font-size:11px; }
 .leadershipStrip p { margin:7px 0 0; font-size:13px; color:var(--muted); }
 .sectionNav { display:flex; flex-wrap:wrap; gap:24px; padding:16px 0; margin:14px 0 24px; border-bottom:1px solid var(--rule); }
 .sectionNav a { display:inline-flex; align-items:center; gap:12px; font-size:13px; font-weight:750; color:var(--blue); }
-.trip { display:grid; grid-template-columns:1.1fr 1fr; gap:0 30px; overflow:hidden; border:1px solid var(--rule); border-top:3px solid var(--amber); border-radius:14px; background:var(--white); scroll-margin-top:24px; }
+.trip { display:grid; grid-template-columns:1.1fr 1fr; gap:0 30px; overflow:hidden; border:1px solid var(--blue); border-top:3px solid var(--accent-on-dark); border-radius:14px; background:var(--blue); color:var(--on-dark); scroll-margin-top:24px; }
 .tripCopy { align-self:center; padding:26px 28px 26px 0; min-width:0; }
 .tripCopy h2 { margin-bottom:12px; }
-.tripCopy>p:not(.eyebrow):not(.role) { font-size:14px; color:var(--muted); }
+.tripCopy>p:not(.eyebrow):not(.role) { font-size:14px; color:var(--on-dark-muted); }
+.tripCopy .eyebrow,.tripCopy .role { color:var(--accent-on-dark); }
 .role { color:var(--blue); font-size:11px; font-weight:750; line-height:1.5; margin-bottom:12px; }
 .organizations { display:flex; flex-wrap:wrap; gap:7px; list-style:none; padding:0; margin:18px 0; }
-.organizations li { padding:6px 10px; border-radius:6px; background:#edf1f3; color:var(--blue); font-size:12px; font-weight:700; }
-.eventOutcomes { width:100%; padding:14px 0; margin-bottom:16px; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+.organizations li { padding:6px 10px; border-radius:6px; background:#ffffff14; border:1px solid #ffffff45; color:var(--on-dark); font-size:12px; font-weight:700; }
+.eventOutcomes { width:100%; padding:16px; margin-bottom:16px; border:1px solid var(--rule); border-radius:8px; background:#edf1f3; }
 .eventOutcomes p { margin:0; color:var(--muted); font-size:12px; }
 .eventOutcomes p+p { margin-top:10px; }
 .eventOutcomes strong { color:var(--blue); }
@@ -32,6 +33,7 @@
 .attendance strong { font-size:17px; }
 .attendance span { font-size:10px; }
 .eventsSection { padding-top:32px; scroll-margin-top:24px; }
+.eventsSection+.eventsSection { padding:24px; margin-top:32px; border-radius:14px; background:var(--sand); }
 .sectionHeading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:20px; }
 .sectionHeading h2 { font-size:clamp(24px,2.2vw,30px); margin-bottom:0; }
 .sectionHeading>span { font-size:12px; color:var(--blue); font-weight:650; }
@@ -79,6 +81,7 @@
   .tripCopy { padding:22px; }
   .eventGrid { grid-template-columns:1fr; gap:18px; }
   .eventsSection { padding-top:28px; }
+  .eventsSection+.eventsSection { padding:20px 16px; margin-top:28px; }
   .eventImage img { height:auto; aspect-ratio:16/9; }
   .cardCopy { padding:20px; }
   .cardCopy h3 { font-size:22px; }

@@ -20,18 +20,18 @@ export default function Home() {
       </figure>
     </section>
 
-    <section className="section shell portfolio-work" id="selected-work">
+    <div className="portfolio-work-band"><section className="section shell portfolio-work" id="selected-work">
       <div className="section-heading"><h2>A closer look at my work.</h2></div>
       <ProjectPreviews compact />
-    </section>
+    </section></div>
 
-    <section className="section shell closing portfolio-closing" id="connect" aria-labelledby="connect-heading">
+    <div className="portfolio-contact-band"><section className="section shell closing portfolio-closing" id="connect" aria-labelledby="connect-heading">
       <h2 id="connect-heading">Let&apos;s connect.</h2>
       <p>For career opportunities, projects, and collaborations.</p>
       <div className="closing-actions">
         <a className="button button-primary" href="mailto:mateosonaglia12@gmail.com">Email me <span aria-hidden="true">→</span></a>
         <a className="text-link" href="https://www.linkedin.com/in/mateo-sonaglia-0b5757264" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
-    </section>
+    </section></div>
   </div>;
 }

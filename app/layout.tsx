@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import "./color-study.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mateosonaglia.com"),

@@ -104,7 +104,7 @@ export default function LeadershipPage() {
         <div>
           <p className={styles.eyebrow}>American Marketing Association · Cal Lutheran</p>
           <h1>Leadership &amp; Community Building</h1>
-          <p className={styles.intro}>I lead Cal Lutheran’s 50+ member AMA chapter and its executive team, connecting students with industry through career experiences, speaker events, and competitions. A defining initiative was conceiving and leading a New York career trip for 10 students, securing university support and coordinating fundraising, outreach, and visits to Google, Ogilvy, the NFL, Hightouch, and Chubb.</p>
+          <p className={styles.intro}>I lead Cal Lutheran’s 50+ member AMA chapter and its executive team, connecting students with industry through career experiences, speaker events, and competitions. A defining initiative was conceiving and leading a New York career trip, securing university support and coordinating fundraising, outreach, and visits to Google, Ogilvy, the NFL, Hightouch, and Chubb.</p>
         </div>
         <a className={styles.chapterLink} href="https://www.instagram.com/amacallutheran/" target="_blank" rel="noreferrer">
           <Image src="/images/ama-logo.png" alt="American Marketing Association logo" width={1024} height={1024} sizes="(max-width: 700px) 64px, 100px" />

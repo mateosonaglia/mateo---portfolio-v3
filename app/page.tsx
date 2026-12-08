@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import ProjectPreviews from "./project-previews";
 
 export default function Home() {
@@ -11,7 +10,7 @@ export default function Home() {
         <p className="hero-lede">My work has taken me from researching international markets and developing and presenting a global marketing strategy to senior leaders at The Cheesecake Factory Bakery to creating content and building partnerships with local businesses. I also lead Cal Lutheran&apos;s American Marketing Association (AMA) chapter and am a co-founder of GETALIKE, a marketing agency that supports local businesses. Each experience has strengthened how I understand a business, work with people, and move projects forward.</p>
         <div className="button-row hero-actions">
           <a className="button button-primary" href="#selected-work">Explore my work <span aria-hidden="true">→</span></a>
-          <Link className="button button-secondary" href="/resume">View resume <span aria-hidden="true">→</span></Link>
+          <a className="button button-secondary" href="/Mateo-Sonaglia-Resume.pdf" download>View resume <span aria-hidden="true">→</span></a>
         </div>
         <a className="hero-linkedin" href="https://www.linkedin.com/in/mateo-sonaglia-0b5757264" target="_blank" rel="noopener noreferrer" aria-label="Mateo Sonaglia on LinkedIn (opens in a new tab)">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>

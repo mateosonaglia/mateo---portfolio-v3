@@ -104,7 +104,7 @@ export default function LeadershipPage() {
         <div>
           <p className={styles.eyebrow}>American Marketing Association · Cal Lutheran</p>
           <h1>Leadership &amp; Community Building</h1>
-          <p className={styles.intro}>Lead a 50+ member chapter and its student executive team, building relationships with industry professionals and university partners. The work spans career trips, speaker events, competitions, promotion, and the planning that brings each experience together.</p>
+          <p className={styles.intro}>I lead Cal Lutheran’s 50+ member AMA chapter and its executive team, connecting students with industry through career experiences, speaker events, and competitions. A defining initiative was conceiving and leading a New York career trip for 10 students, securing university support and coordinating fundraising, outreach, and visits to Google, Ogilvy, the NFL, Hightouch, and Chubb.</p>
         </div>
         <a className={styles.chapterLink} href="https://www.instagram.com/amacallutheran/" target="_blank" rel="noreferrer">
           <Image src="/images/ama-logo.png" alt="American Marketing Association logo" width={1024} height={1024} sizes="(max-width: 700px) 64px, 100px" />
@@ -134,7 +134,6 @@ export default function LeadershipPage() {
           <ul className={styles.organizations} aria-label="Organizations visited">
             {["Hightouch", "Ogilvy", "Google", "NFL", "Chubb"].map(name => <li key={name}>{name}</li>)}
           </ul>
-          <p className={styles.tripNote}>The Dean later described the trip as the highlight of his year.</p>
         </div>
       </section>
 
